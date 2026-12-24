@@ -20,7 +20,7 @@
   --border2: rgba(0,0,0,0.18);
   --text: #1a1916;
   --text2: #6b6760;
-  --text3: #9e9b96;
+  --text3: #78746d;
   --green: #2d6a4f;
   --green-bg: #e8f5ee;
   --green-border: #a8d5b8;
@@ -30,6 +30,9 @@
   --red: #c53030;
   --red-bg: #fed7d7;
   --red-border: #feb2b2;
+  --amber: #8a4b12;
+  --amber-bg: #fbf0e2;
+  --amber-border: #e5c79f;
   --accent: #3d3a35;
   --radius: 10px;
   --radius-lg: 14px;
@@ -59,7 +62,7 @@ body {
   display: flex; align-items: center; justify-content: space-between;
 }
 .header-left { display: flex; align-items: baseline; gap: 10px; }
-.logo { font-family: var(--mono); font-size: 15px; font-weight: 500; letter-spacing: -0.02em; }
+.logo { font-size: 17px; font-weight: 500; letter-spacing: -0.02em; }
 .cycle-pill {
   font-family: var(--mono); font-size: 11px; color: var(--text3);
   background: var(--surface2); border: 1px solid var(--border);
@@ -118,7 +121,7 @@ body {
 
 /* Progress bar */
 .progress-wrap { margin-bottom: 12px; }
-.progress-bar { height: 3px; background: var(--surface2); border-radius: 2px; overflow: hidden; }
+.progress-bar { height: 4px; background: var(--surface2); border-radius: 2px; overflow: hidden; }
 .progress-fill { height: 100%; background: var(--green); border-radius: 2px; transition: width 0.4s ease; }
 
 /* Exercise cards */
@@ -128,26 +131,27 @@ body {
   margin-bottom: 7px; display: flex; align-items: flex-start; gap: 12px;
   transition: opacity 0.2s;
 }
-.ex-card.done { opacity: 0.38; }
+.ex-card.done { opacity: 0.55; }
 .ex-card.disabled-ex { opacity: 0.45; }
 
 .check {
-  width: 20px; height: 20px; flex-shrink: 0; margin-top: 1px;
-  border: 1.5px solid var(--border2); border-radius: 5px;
+  width: 26px; height: 26px; flex-shrink: 0; position: relative;
+  border: 1.5px solid var(--text3); border-radius: 50%;
   cursor: pointer; display: flex; align-items: center; justify-content: center;
   background: var(--surface); transition: all 0.15s;
 }
-.check.checked { background: var(--green); border-color: var(--green); color: white; font-size: 12px; }
+.check.checked { background: var(--green); border-color: var(--green); color: white; font-size: 14px; }
+.check::before { content: ''; position: absolute; inset: -10px; } /* larger tap area */
 
 .ex-body { flex: 1; min-width: 0; }
-.ex-name { font-size: 14px; font-weight: 500; line-height: 1.4; }
+.ex-name { font-size: 16px; font-weight: 500; line-height: 1.4; }
 .ex-name.done { text-decoration: line-through; }
-.ex-notes { font-size: 12px; color: var(--text2); margin-top: 4px; line-height: 1.5; font-family: var(--mono); }
+.ex-notes { font-size: 14px; color: var(--text2); margin-top: 2px; line-height: 1.5; }
 .ex-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
 
-.tag { font-size: 10px; padding: 2px 7px; border-radius: 20px; font-family: var(--mono); }
+.tag { font-size: 11px; padding: 2px 8px; border-radius: 20px; }
 .tag.foundation { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-border); }
-.tag.movement { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-border); }
+.tag.movement { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber-border); }
 .tag.stretch { background: var(--blue-bg); color: var(--blue); border: 1px solid var(--blue-border); }
 .tag.plain { background: var(--surface2); color: var(--text2); border: 1px solid var(--border); }
 .tag.disabled { background: var(--red-bg); color: var(--red); border: 1px solid #e0a0a0; }
@@ -265,6 +269,20 @@ body {
 }
 .info-box code { font-family: var(--mono); font-size: 12px; background: var(--border); padding: 1px 5px; border-radius: 4px; color: var(--text); }
 
+/* Overall progress */
+.overview { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.overview-count { font-size: 15px; color: var(--text2); }
+.overview-count strong { font-size: 26px; font-weight: 500; color: var(--text); letter-spacing: -0.02em; }
+.next-cycle { width: 100%; justify-content: center; padding: 12px; margin-bottom: 16px; font-size: 15px; }
+
+/* Totals per type */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stat { padding: 10px 12px; border-radius: var(--radius); font-size: 12px; }
+.stat strong { display: block; font-size: 16px; font-weight: 500; }
+.stat.foundation { background: var(--green-bg); color: var(--green); }
+.stat.movement { background: var(--amber-bg); color: var(--amber); }
+.stat.stretch { background: var(--blue-bg); color: var(--blue); }
+
 /* Family tiles grid */
 .family-grid {
   display: grid;
@@ -272,80 +290,31 @@ body {
   gap: 10px;
   margin-bottom: 16px;
 }
-@media (min-width: 400px) {
-  .family-grid { grid-template-columns: repeat(3, 1fr); }
-}
-
 .family-tile {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 16px 12px;
+  padding: 12px 10px;
   text-align: center;
   cursor: pointer;
-  transition: all 0.2s;
-  position: relative;
-  overflow: hidden;
+  transition: border-color 0.2s, background 0.1s;
 }
-.family-tile:hover {
-  border-color: var(--text);
-  transform: translateY(-2px);
-}
-.family-tile.selected {
-  background: var(--text);
-  color: var(--bg);
-  border-color: var(--text);
-}
-.family-tile.selected .family-icon,
-.family-tile.selected .family-name,
-.family-tile.selected .family-progress {
-  color: var(--bg);
-}
-.family-icon {
-  width: 72px;
-  height: 72px;
-  margin: 0 auto 12px;
-  color: var(--text);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
+.family-tile:active { background: var(--surface2); }
+@media (hover: hover) { .family-tile:hover { border-color: var(--text); } }
+.family-tile.complete { background: var(--green-bg); border-color: var(--green-border); }
+.family-tile.complete .family-progress { color: var(--green); }
+.family-icon { width: 64px; height: 64px; margin: 0 auto 8px; overflow: hidden; }
 .family-icon img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
+  width: 100%; height: 100%; object-fit: contain;
+  /* The icons come from different sets: render them all as dark line art on the tile color */
+  filter: grayscale(1) brightness(0.7) contrast(4);
+  mix-blend-mode: multiply;
 }
-.family-name {
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--text);
-  margin-bottom: 6px;
-}
-.family-progress {
-  font-family: var(--mono);
-  font-size: 10px;
-  color: var(--text3);
-}
-.family-tile.selected .family-progress {
-  color: rgba(255,255,255,0.7);
-}
-.family-tile .progress-dot {
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--surface2);
-  margin: 0 2px;
-}
-.family-tile.selected .progress-dot {
-  background: rgba(255,255,255,0.3);
-}
-.family-tile .progress-dot.done {
-  background: var(--green);
-}
-.family-tile.selected .progress-dot.done {
-  background: #4ade80;
-}
+.family-icon img[alt="Side-lying"], .family-icon img[alt="Prone"] { transform: scale(1.25); }
+.family-name { font-size: 14px; font-weight: 500; }
+.family-progress { font-size: 12px; color: var(--text3); margin-bottom: 6px; }
+
+.family-title { font-size: 22px; font-weight: 500; letter-spacing: -0.02em; }
 
 /* Back button */
 .back-btn {
@@ -468,6 +437,35 @@ function createState(exercises) {
   };
 }
 
+// Data saved before families existed has position tags instead of family/subcategory,
+// and filed movements under foundation with a "Locomotion" tag. Upgrade it in place:
+// ids stay the same, so checked-off exercises, edited notes and custom entries survive.
+const TAG_TO_FAMILY = {
+  'Supine': 'Supine', 'Side-lying': 'Side Lying', 'Prone': 'Prone',
+  'Sitting': 'Sitting', 'Quadruped': 'Quadruped', 'Lunge': 'Lunge',
+  'Squat': 'Squat', 'Standing': 'Standing', 'Walking': 'Walking & Favorites'
+};
+
+function upgradeExercises(s) {
+  if (s.exercises.every(e => e.family)) return false;
+  s.exercises = s.exercises.map(e => {
+    if (e.family) return e;
+    const tags = e.tags || [];
+    const tag = tags.find(t => TAG_TO_FAMILY[t]);
+    const category = e.category === 'foundation' && tags.includes('Locomotion') ? 'movement' : e.category;
+    return {
+      ...e, category,
+      // Untagged exercises go under favorites so they stay visible
+      family: tag ? TAG_TO_FAMILY[tag] : 'Walking & Favorites',
+      subcategory: category.charAt(0).toUpperCase() + category.slice(1),
+      notes: e.notes || '',
+    };
+  });
+  s.order = buildOrder(s.exercises, []);
+  s.version = 2;
+  return true;
+}
+
 function exById(id) { return state.exercises.find(e => e.id === id); }
 
 // ── Bootstrap ──────────────────────────────────────────────────────────────
@@ -486,6 +484,7 @@ async function init() {
     }
     saveState();
   } else {
+    if (upgradeExercises(state)) saveState();
     // Rebuild order if exercise structure has changed
     const savedIds = new Set([...(state.order.foundation || []), ...(state.order.movement || []), ...(state.order.stretch || [])]);
     const currentIds = new Set(state.exercises.map(e => e.id));
@@ -569,21 +568,14 @@ function refreshList() {
   const listEl = document.getElementById('exercise-list');
   if (listEl) listEl.innerHTML = renderExerciseList();
 
-  const doneF = countDone('foundation'), totF = countTotal('foundation');
-  const doneS = countDone('stretch'), totS = countTotal('stretch');
-  const cat = checklistCat;
-  const d = cat === 'foundation' ? doneF : doneS;
-  const t = cat === 'foundation' ? totF : totS;
-  const pct = t > 0 ? Math.round(d / t * 100) : 0;
-
-  const fill = document.getElementById('progress-fill');
-  if (fill) fill.style.width = pct + '%';
-
-  // Update cat tab counts
-  const tabF = document.getElementById('cat-tab-foundation');
-  const tabS = document.getElementById('cat-tab-stretch');
-  if (tabF) tabF.querySelector('.tab-count').textContent = `${doneF}/${totF}`;
-  if (tabS) tabS.querySelector('.tab-count').textContent = `${doneS}/${totS}`;
+  if (selectedFamily) {
+    const exs = state.exercises.filter(e => e.family === selectedFamily);
+    const done = exs.filter(e => state.completed[e.id]).length;
+    const fill = document.getElementById('progress-fill');
+    const count = document.getElementById('family-count');
+    if (fill) fill.style.width = (exs.length ? Math.round(done / exs.length * 100) : 0) + '%';
+    if (count) count.textContent = `${done}/${exs.length}`;
+  }
 
   // Banner + next cycle
   const banner = document.getElementById('complete-banner');
@@ -598,7 +590,8 @@ function renderChecklistShell() {
   const doneM = countDone('movement'), totM = countTotal('movement');
   const doneS = countDone('stretch'), totS = countTotal('stretch');
   const cat = checklistCat;
-  const pct = 0; // Not used in family view
+  const done = doneF + doneM + doneS, total = totF + totM + totS;
+  const pct = total ? Math.round(done / total * 100) : 0;
 
   // If a family is selected, show family view
   if (selectedFamily) {
@@ -610,11 +603,11 @@ function renderChecklistShell() {
     const familyPct = familyTotal > 0 ? Math.round(familyDone / familyTotal * 100) : 0;
 
     return `
-  <button class="back-btn" onclick="selectFamily(null)">← Back to all families</button>
+  <button class="back-btn" onclick="selectFamily(null)">← All families</button>
 
-  <div class="section-header">
-    <span class="section-label">${normalizeFamilyName(selectedFamily)}</span>
-    <span class="section-count">${familyDone}/${familyTotal}</span>
+  <div class="section-header" style="margin-top:4px">
+    <span class="family-title">${normalizeFamilyName(selectedFamily)}</span>
+    <span class="section-count" id="family-count">${familyDone}/${familyTotal}</span>
   </div>
 
   <div class="progress-wrap">
@@ -631,14 +624,14 @@ function renderChecklistShell() {
     <small>Cycle ${state.cycle} done — ${totF + totM + totS} exercises</small>
   </div>
 
-  <div class="toolbar">
-    <button id="next-cycle-btn" class="btn" onclick="nextCycle()" style="display:${allDone() ? 'inline-flex' : 'none'}">Next cycle →</button>
+  <button id="next-cycle-btn" class="btn primary next-cycle" onclick="nextCycle()" style="display:${allDone() ? 'inline-flex' : 'none'}">Next cycle →</button>
+
+  <div class="overview">
+    <div class="overview-count"><strong>${done}</strong> of ${total} done</div>
     <button class="btn" onclick="clearAll()">Clear</button>
   </div>
-
-  <div class="section-header" style="margin-top:4px">
-    <span class="section-label">Movement Families</span>
-    <span class="section-count">${doneF + doneM + doneS}/${totF + totM + totS} total</span>
+  <div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
   </div>
 
   <div class="family-grid">
@@ -648,27 +641,22 @@ function renderChecklistShell() {
       const totalCount = familyExercises.length;
       const icon = FAMILY_ICONS[normalizeFamilyName(family)] || FAMILY_ICONS['Standing'];
       
-      // Create progress dots
-      const dots = Array(totalCount).fill(0).map((_, i) => 
-        `<span class="progress-dot ${i < doneCount ? 'done' : ''}"></span>`
-      ).join('');
-      
-      return `<div class="family-tile" onclick="selectFamily('${esc(family)}')">
+      const familyPct = totalCount ? Math.round(doneCount / totalCount * 100) : 0;
+      const complete = totalCount > 0 && doneCount === totalCount;
+
+      return `<div class="family-tile ${complete ? 'complete' : ''}" onclick="selectFamily('${esc(family)}')">
         <div class="family-icon">${icon}</div>
         <div class="family-name">${normalizeFamilyName(family)}</div>
-        <div class="family-progress">${doneCount}/${totalCount}</div>
-        <div class="family-progress" style="margin-top:4px">${dots}</div>
+        <div class="family-progress">${complete ? '✓ ' : ''}${doneCount}/${totalCount}</div>
+        <div class="progress-bar"><div class="progress-fill" style="width:${familyPct}%"></div></div>
       </div>`;
     }).join('')}
   </div>
 
-  <div class="section-header" style="margin-top:20px">
-    <span class="section-label">Quick Stats</span>
-  </div>
-  <div class="info-box">
-    <strong>Foundation:</strong> ${doneF}/${totF} completed<br>
-    <strong>Movement:</strong> ${doneM}/${totM} completed<br>
-    <strong>Stretch:</strong> ${doneS}/${totS} completed
+  <div class="stats">
+    <div class="stat foundation"><strong>${doneF}/${totF}</strong>Foundation</div>
+    <div class="stat movement"><strong>${doneM}/${totM}</strong>Movement</div>
+    <div class="stat stretch"><strong>${doneS}/${totS}</strong>Stretch</div>
   </div>`;
 }
 
@@ -710,8 +698,6 @@ function renderExerciseList() {
         ${ex.notes ? `<div class="ex-notes">${esc(ex.notes)}</div>` : ''}
         <div class="ex-tags">
           <span class="tag ${ex.category}">${categoryLabel}</span>
-          <span class="tag plain">${normalizeFamilyName(ex.family)}</span>
-          <span class="tag plain">${ex.subcategory}</span>
         </div>
       </div>
     </div>`;
@@ -750,7 +736,7 @@ window.toggleDone = id => {
   saveState(); refreshList();
 };
 
-window.clearAll = () => { state.completed = {}; saveState(); refreshList(); };
+window.clearAll = () => { state.completed = {}; saveState(); render(); };
 
 
 window.nextCycle = () => {
