@@ -1,160 +1,670 @@
 # Foundation & Restoration Exercises
 # Edit this file to update your exercise list, then run: python3 convert.py
-# The converted exercises.json will be deployed to your phone
+#
+# Fields per exercise:
+#   Name, Notes
+#   Phase    where it goes in a session: prep, practice, push or stretch
+#   Level    1 easy, 2 medium, 3 hard. Sessions always open with a level 1
+#   Minutes  time to reserve for it (both sides together)
+#   Joints   wrists, shoulders, spine, hips, ankles. Used to match the warm-up to the work
+#   Flow     yes = travelling movement that can be combined in the Play part
+#   Source   optional, e.g. GMB
 
 Supine:
   Foundation:
     - Name: "Supine with knees straightish in the air"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: prep
+      Level: 1
+      Minutes: 2
+      Joints: "spine"
+
+    - Name: "Hollow body hold"
+      Notes: "Low back pressed down, ribs in. Bend the knees to make it easier. Short holds"
+      Phase: push
+      Level: 2
+      Minutes: 2
+      Joints: "spine"
+      Source: GMB
+
   Movement:
     - Name: "Dead bugs"
       Notes: "30 reps"
-  
+      Phase: practice
+      Level: 1
+      Minutes: 2
+      Joints: "spine, shoulders"
+
+    - Name: "Lying hip rotations"
+      Notes: "Ankle over opposite knee; rotate the hip in and out, then hold with a hand on the knee. 10 reps e/s"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "hips"
+      Source: GMB
+
   Stretch:
     - Name: "(Asymmetrical) happy baby"
       Notes: ""
-    
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "hips"
+
     - Name: "Plow"
       Notes: ""
+      Phase: stretch
+      Level: 3
+      Minutes: 2
+      Joints: "spine"
+
+    - Name: "Piriformis stretch"
+      Notes: "Cross one leg fully over the other, pull that knee to the opposite shoulder. 10 reps, then hold 10-30 s e/s"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "hips"
+      Source: GMB
+
 
 Side Lying:
   Foundation:
     - Name: "Side plank on knees with hips in air"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "shoulders, spine"
+
   Movement:
     - Name: "Side plank on feet with rotations and leg lifts"
       Notes: "10 reps of combo"
-  
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "shoulders, spine, hips"
+
+    - Name: "Shrimp (hip escape)"
+      Notes: "From your side, push off the foot and slide your hips back and away. Alternate sides"
+      Phase: push
+      Level: 2
+      Minutes: 2
+      Joints: "hips, spine"
+      Source: GMB
+
   Stretch:
     - Name: "Supine side-lying twist"
       Notes: ""
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "spine"
+
 
 Prone:
   Foundation:
     - Name: "Child's pose"
       Notes: "30 breaths"
-    
+      Phase: prep
+      Level: 1
+      Minutes: 2
+      Joints: "spine, hips"
+
     - Name: "Seal position"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: practice
+      Level: 1
+      Minutes: 2
+      Joints: "spine, wrists"
+
   Movement:
     - Name: "Half rolls"
       Notes: "15 e/s"
-    
+      Phase: practice
+      Level: 1
+      Minutes: 2
+      Joints: "spine"
+
     - Name: "(half) Supermans"
       Notes: ""
-  
+      Phase: push
+      Level: 2
+      Minutes: 2
+      Joints: "spine, shoulders"
+
+    - Name: "Prone extension"
+      Notes: "On forearms, lift and lengthen the chest. Bend from the mid and upper back, not the low back. 10 slow reps"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "spine"
+      Source: GMB
+
+    - Name: "Kneeling push-ups"
+      Notes: "Straight line from knees to head. Stop with a few good reps left"
+      Phase: push
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders"
+      Source: GMB
+
   Stretch:
     - Name: "Cliff hanger"
       Notes: ""
-    
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "shoulders, spine"
+
     - Name: "Sphinx"
       Notes: "30 breaths; play with elbow positioning"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "spine"
+
+    - Name: "Bent-arm chest stretch"
+      Notes: "Face down, one hand out to the side; rock toward that hand and let the chest drop. 5 pulses, then hold 15-20 s e/s"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "shoulders"
+      Source: GMB
+
 
 Sitting:
   Foundation:
     - Name: "L-sit"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "wrists, shoulders, hips"
+
   Movement:
     - Name: "Spinal rocks"
       Notes: ""
-  
+      Phase: prep
+      Level: 2
+      Minutes: 1
+      Joints: "spine"
+
+    - Name: "Seated rotation & side bend"
+      Notes: "Exhale as you rotate one way, inhale as you bend the other way. 30 s e/s"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "spine"
+      Source: GMB
+
+    - Name: "Traveling butterfly"
+      Notes: "From straight legs, push your hips to your heels into butterfly and back. Keep moving, no long holds"
+      Phase: practice
+      Level: 1
+      Minutes: 2
+      Joints: "hips, wrists"
+      Source: GMB
+
+    - Name: "Three point bridge"
+      Notes: "One hand behind you, fingers away; drive the hips up and reach the free arm overhead. 5-10 s, alternate sides"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders, hips"
+      Source: GMB
+
   Stretch:
     - Name: "Ring sit butterfly stretch"
       Notes: ""
-    
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "hips"
+
     - Name: "Pancake (V-sit)"
       Notes: "using bands or table leg"
-    
+      Phase: stretch
+      Level: 3
+      Minutes: 2
+      Joints: "hips"
+
     - Name: "90:90"
       Notes: ""
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "hips"
+
+    - Name: "Lounge chair stretch"
+      Notes: "Hands behind you, fingers back. Chest up, shoulders back; pulse 5x, then hold 10-30 s"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "shoulders"
+      Source: GMB
+
+    - Name: "Half pancake"
+      Notes: "One leg straight, one bent. Rotate to the bent knee, reach the top arm over toward the straight leg. 30-60 s e/s"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "hips, spine"
+      Source: GMB
+
 
 Quadruped:
   Foundation:
     - Name: "All fours on elbows"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: prep
+      Level: 1
+      Minutes: 2
+      Joints: "shoulders, spine"
+
   Movement:
     - Name: "Bird dogs"
       Notes: "30 reps"
-    
+      Phase: practice
+      Level: 1
+      Minutes: 2
+      Joints: "spine, shoulders"
+
     - Name: "High Bear crawl"
-      Notes: ""
-    
+      Notes: "Hips high, opposite hand and foot move together. Bend the knees as much as you need"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders"
+      Flow: yes
+
     - Name: "Crab"
-      Notes: ""
+      Notes: "Belly up, hands behind you. Push up tall, move slowly, avoid swaying side to side"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders, hips"
+      Flow: yes
+
+    - Name: "Wrist rocks"
+      Notes: "On all fours, rock 5x with fingers forward, then 5x with fingers toward the knees. Hold the last rep 10 s"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "wrists"
+      Source: GMB
+
+    - Name: "Palm lifts & wrist side-to-sides"
+      Notes: "Fingers stay down: lift the palms 10x, then rock side to side 10x with fingers pointing out"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "wrists"
+      Source: GMB
+
+    - Name: "Plank circles for wrists"
+      Notes: "Hands and knees, palms flat; circle your weight around the hands. 5 each way. Knees further back is harder"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "wrists, shoulders"
+      Source: GMB
+
+    - Name: "Shoulder circles on all fours"
+      Notes: "Straight arms, draw the widest circle you can with the shoulder blades. 5 each way"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "shoulders"
+      Source: GMB
+
+    - Name: "Spinal circles on all fours"
+      Notes: "Slow circles with the ribcage and whole spine. Change direction halfway"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "spine"
+      Source: GMB
+
+    - Name: "Quadruped twist"
+      Notes: "One hand on the low back, lead with the elbow and look up. 30 s e/s"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "spine, shoulders"
+      Source: GMB
+
+    - Name: "Wag tail"
+      Notes: "Knees together, feet lifted; swing the feet side to side with a flat back. 10 e/s"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "spine"
+      Source: GMB
+
+    - Name: "Sit-through to frog"
+      Notes: "From all fours, thread one leg through and sit, return, open the knees into frog. 5 rounds"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "hips, wrists, shoulders"
+      Source: GMB
+
+    - Name: "Bent-arm Bear"
+      Notes: "Bear with elbows bent and weight shifted into the hands. Small steps, short sets"
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "wrists, shoulders"
+      Flow: yes
+      Source: GMB
+
+    - Name: "Crab toe taps"
+      Notes: "In Crab, hips up, reach one hand to the opposite foot. Alternate"
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "wrists, shoulders, hips"
+      Source: GMB
+
+  Stretch:
+    - Name: "Quadruped side bend"
+      Notes: "Walk the hands to one side, sit back and breathe into the long side. 10 reps, then hold 30 s e/s"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "spine, shoulders"
+      Source: GMB
+
+    - Name: "Frog stretch"
+      Notes: "Knees wide, insides of the feet down. Rock back while squeezing the knees, relax forward, then hold up to 1 min"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "hips"
+      Source: GMB
+
+    - Name: "Upper back opener on a chair"
+      Notes: "Elbows on a chair, drop the hips back and let the chest sink on the exhale. 30-60 s"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "shoulders, spine"
+      Source: GMB
+
 
 Lunge:
   Foundation:
     - Name: "Lunge hold"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "hips, ankles"
+
   Movement:
     - Name: "Duck walking"
       Notes: ""
-  
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "hips, ankles"
+      Flow: yes
+
+    - Name: "Kneeling lunge rocks"
+      Notes: "Chest tall, squeeze the rear glute, ease in and out. 10 e/s, no long hold"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "hips, ankles"
+      Source: GMB
+
+    - Name: "Lunge rotations"
+      Notes: "In a lunge, hand down by the front foot; rotate and reach the other arm up. 5 e/s"
+      Phase: prep
+      Level: 2
+      Minutes: 1
+      Joints: "spine, hips"
+      Source: GMB
+
+    - Name: "Lunge to pigeon to squat"
+      Notes: "Flow through all three, pausing for a breath or two in each. Switch sides"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "hips, ankles"
+      Source: GMB
+
   Stretch:
     - Name: "Blaster"
       Notes: "On all fours + lunge stepup + hip flexor stretch"
-    
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "hips"
+
     - Name: "Half kneel"
       Notes: "bottom of hunter's lunge + bring arms down to ground"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "hips"
+
+    - Name: "Pigeon stretch"
+      Notes: "Front knee around 90 degrees, chest tall; roll the hip toward the heel, then the back foot. 10 reps, then hold 10-30 s e/s"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "hips"
+      Source: GMB
+
+    - Name: "Kneeling hamstring stretch"
+      Notes: "Front leg straight, hinge from the hips with a long back. 10 reps, then hold 10-30 s e/s"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "hips"
+      Source: GMB
+
 
 Squat:
   Foundation:
     - Name: "Low bear crawl hold on 1 arm"
       Notes: "accumulate 30 breaths, neck nods & rotations"
-    
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "wrists, shoulders"
+
     - Name: "Squat hold on toes"
       Notes: "accumulate 30 breaths, neck nods & rotations"
-  
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "ankles, hips"
+
   Movement:
     - Name: "Low bear crawl"
       Notes: ""
-  
+      Phase: push
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders"
+      Flow: yes
+
+    - Name: "A-frame to squat"
+      Notes: "Push the floor away in the A-frame, then walk the feet in to a squat. A few breaths in each, back and forth"
+      Phase: prep
+      Level: 2
+      Minutes: 2
+      Joints: "shoulders, hips, ankles"
+      Source: GMB
+
+    - Name: "Squatting knee drops"
+      Notes: "In your comfortable squat, rotate one knee in toward the floor, then the other. Keep moving"
+      Phase: prep
+      Level: 2
+      Minutes: 1
+      Joints: "hips, ankles"
+      Source: GMB
+
+    - Name: "Monkey"
+      Notes: "Squat, plant both hands to one side, shift the weight and hop or step across. Go both ways"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders, hips, ankles"
+      Flow: yes
+      Source: GMB
+
+    - Name: "Frogger"
+      Notes: "From a squat, reach the hands forward, push down to lift the hips, land softly behind the hands"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders, hips, ankles"
+      Flow: yes
+      Source: GMB
+
+    - Name: "Cossack squat"
+      Notes: "Wide stance, sink to one side with the other leg straight. Use a support if needed"
+      Phase: push
+      Level: 3
+      Minutes: 2
+      Joints: "hips, ankles"
+      Source: GMB
+
   Stretch:
     - Name: "Squat hold on flat feet"
       Notes: "accumulate 5 min"
-    
+      Phase: stretch
+      Level: 2
+      Minutes: 5
+      Joints: "hips, ankles"
+
     - Name: "Thread the needle"
       Notes: "sit on yoga block"
-    
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "hips"
+
     - Name: "Moving Squat one foot flat one foot on toes"
       Notes: "stretch ankle & calf & shift weight continuously"
+      Phase: stretch
+      Level: 2
+      Minutes: 2
+      Joints: "ankles, hips"
+
 
 Standing:
   Foundation:
     - Name: "Seiza"
       Notes: "30 breaths, neck nods & rotations"
-    
+      Phase: prep
+      Level: 1
+      Minutes: 2
+      Joints: "ankles, spine"
+
     - Name: "Tall kneeling"
       Notes: "30 breaths, neck nods & rotations"
-  
+      Phase: prep
+      Level: 1
+      Minutes: 2
+      Joints: "hips, spine"
+
   Movement:
     - Name: "Standing cross crawl"
       Notes: ""
-    
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "hips, spine"
+
     - Name: "Hip windmills"
       Notes: ""
-  
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "hips"
+
+    - Name: "Full body shake"
+      Notes: "Feet shoulder-width, soft knees. Shake everything out, lift and drop the shoulders"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "shoulders"
+      Source: GMB
+
+    - Name: "Tall kneeling side reach"
+      Notes: "One hand on the hip, other arm long overhead; exhale up and over. 30 s e/s"
+      Phase: prep
+      Level: 1
+      Minutes: 1
+      Joints: "shoulders, spine"
+      Source: GMB
+
+    - Name: "Inchworm"
+      Notes: "Fold, walk the hands out to a plank, walk the feet back in. Bend the knees as needed"
+      Phase: practice
+      Level: 2
+      Minutes: 2
+      Joints: "wrists, shoulders"
+      Flow: yes
+      Source: GMB
+
   Stretch:
     - Name: "Rag doll forward fold"
       Notes: "hold at least until able to touch floor with all fingers"
-    
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "spine"
+
     - Name: "Pins & needles"
       Notes: "max. attempt"
-    
+      Phase: stretch
+      Level: 3
+      Minutes: 2
+      Joints: "hips"
+
     - Name: "Horse stance"
       Notes: ""
+      Phase: stretch
+      Level: 3
+      Minutes: 2
+      Joints: "hips"
+
+    - Name: "Clasped hands extension"
+      Notes: "Fingers laced behind you (or hold a towel), chest tall, lift the arms. 5 pulses, then hold 10-30 s"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "shoulders"
+      Source: GMB
+
 
 Walking & Favorites:
   Foundation:
     - Name: "Backward walking"
       Notes: "at least 5 min"
-  
+      Phase: practice
+      Level: 1
+      Minutes: 5
+      Joints: "ankles"
+
+  Movement:
+    - Name: "Passive to active hang"
+      Notes: "Needs a bar, feet can stay down. Alternate relaxed hang and straight-arm pull, 5 reps"
+      Phase: push
+      Level: 2
+      Minutes: 2
+      Joints: "shoulders"
+      Source: GMB
+
   Stretch:
     - Name: "Incline step ankle stretch (straight & bent knee)"
       Notes: "e.g. on rack foot"
+      Phase: stretch
+      Level: 1
+      Minutes: 2
+      Joints: "ankles"

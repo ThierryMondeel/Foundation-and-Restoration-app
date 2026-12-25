@@ -2,6 +2,20 @@
 
 Personal exercise tracker for restoration, foundation and stretch work.
 
+## How sessions work
+
+Pick 15, 30 or 45 minutes and the app suggests a session, inspired by GMB's Praxis method:
+
+1. **Prep**: easy warm-up, always starting with a level 1 exercise and matched to the joints the session loads
+2. **Practice**: controlled holds and movement skills
+3. **Play**: combine two travelling movements
+4. **Push**: harder work (left out when you tick "Take it easy")
+5. **Stretch**: long holds, once you are warm
+6. **Ponder**: rate the session and star what you want more of
+
+The longer ago you did an exercise, the sooner it comes back, so everything rotates through.
+★ Focus makes an exercise come up roughly twice as often. Pause leaves it out.
+
 ## Files
 
 ```
@@ -44,7 +58,7 @@ manifest.json    ← PWA manifest (enables "Add to Home Screen")
 ## Updating your exercise list
 
 **On your Mac:**
-1. Edit `exercises.yaml` - it's organized by category and position for easy editing
+1. Edit `exercises.yaml` - it's organized by movement family; the fields are explained at the top of the file
 2. Run `python3 convert.py` to generate `exercises.json`
 3. Commit and push to GitHub
 
@@ -54,11 +68,7 @@ manifest.json    ← PWA manifest (enables "Add to Home Screen")
 
 Any device opening the app will get the updated list on next load.
 
-**Note**: existing per-device progress/settings live in localStorage and are not
-affected by edits to `exercises.yaml` unless you hit "Reset to defaults" in Settings.
+Progress, focus, pauses and session history stay on the device. Exercises are matched by name,
+so renaming one in `exercises.yaml` makes it count as a new exercise.
 
-## Syncing between devices
-
-- **Export** a backup from the Manage tab on device A
-- **Import** it on device B
-- Or use "Reset to defaults" on a new device to start fresh with the latest `exercises.yaml`
+There is no syncing between devices yet.

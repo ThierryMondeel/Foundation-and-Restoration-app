@@ -1,5 +1,7 @@
 import json
 
+PHASES = ('prep', 'practice', 'push', 'stretch')
+
 def parse_yaml(content):
     """Simple YAML parser for the new movement family structure"""
     lines = content.split('\n')
@@ -64,12 +66,8 @@ def parse_yaml(content):
         
         # Exercise properties (6+ spaces)
         elif in_exercise and indent >= 6:
-            if stripped.startswith('Notes:') or stripped.startswith('notes:'):
-                # Handle both capitalized and lowercase
-                if stripped.startswith('Notes:'):
-                    current_exercise['notes'] = stripped[7:].strip().strip('"')
-                else:
-                    current_exercise['notes'] = stripped[6:].strip().strip('"')
+            key, _, value = stripped.partition(':')
+            current_exercise[key.strip().lower()] = value.strip().strip('"')
     
     # Don't forget the last exercise
     if current_exercise and current_subcategory:
@@ -99,13 +97,31 @@ exercises = []
 for movement, subcategories in data.items():
     for subcategory, exercise_list in subcategories.items():
         for exercise in exercise_list:
-            exercises.append({
+            category = map_subcategory_to_category(subcategory)
+            entry = {
                 'name': exercise['name'],
-                'category': map_subcategory_to_category(subcategory),
+                'category': category,
                 'family': movement,
                 'subcategory': subcategory,
-                'notes': exercise.get('notes', '')
-            })
+                'notes': exercise.get('notes', ''),
+                'phase': exercise.get('phase', 'stretch' if category == 'stretch' else 'practice'),
+                'level': int(exercise.get('level', 2)),
+                'mins': int(exercise.get('minutes', 2)),
+                'joints': [j.strip() for j in exercise.get('joints', '').split(',') if j.strip()],
+            }
+            if entry['phase'] not in PHASES:
+                raise SystemExit(f"{entry['name']}: Phase must be one of {', '.join(PHASES)}")
+            if exercise.get('flow', '').lower() in ('yes', 'true'):
+                entry['flow'] = True
+            if exercise.get('source'):
+                entry['source'] = exercise['source']
+            exercises.append(entry)
+
+names = [e['name'] for e in exercises]
+duplicates = {n for n in names if names.count(n) > 1}
+if duplicates:
+    # The app recognises exercises by name, so progress would get mixed up
+    raise SystemExit(f"Duplicate names: {', '.join(sorted(duplicates))}")
 
 # Write to JSON
 with open('./exercises.json', 'w') as f:

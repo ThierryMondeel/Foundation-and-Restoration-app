@@ -72,8 +72,7 @@ body {
 /* Content area */
 .content { padding: 16px; }
 
-/* Toolbar */
-.toolbar { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+/* Buttons */
 .btn {
   display: inline-flex; align-items: center; gap: 5px;
   padding: 7px 13px; border-radius: var(--radius);
@@ -84,19 +83,6 @@ body {
 .btn:active { background: var(--surface2); }
 .btn.primary { background: var(--text); color: var(--bg); border-color: transparent; }
 .btn.primary:active { opacity: 0.8; }
-.btn.danger { color: var(--red); border-color: #e0a0a0; }
-.btn.danger:active { background: var(--red-bg); }
-
-/* Search */
-.search-wrap { position: relative; margin-bottom: 12px; }
-.search-icon { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--text3); font-size: 14px; pointer-events: none; }
-.search {
-  width: 100%; padding: 9px 12px 9px 34px;
-  border: 1px solid var(--border2); border-radius: var(--radius);
-  background: var(--surface); font-family: var(--sans); font-size: 14px;
-  color: var(--text); outline: none;
-}
-.search:focus { border-color: var(--text); }
 
 /* Filter chips */
 .filter-bar { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
@@ -132,7 +118,6 @@ body {
   transition: opacity 0.2s;
 }
 .ex-card.done { opacity: 0.55; }
-.ex-card.disabled-ex { opacity: 0.45; }
 
 .check {
   width: 26px; height: 26px; flex-shrink: 0; position: relative;
@@ -154,9 +139,7 @@ body {
 .tag.movement { background: var(--amber-bg); color: var(--amber); border: 1px solid var(--amber-border); }
 .tag.stretch { background: var(--blue-bg); color: var(--blue); border: 1px solid var(--blue-border); }
 .tag.plain { background: var(--surface2); color: var(--text2); border: 1px solid var(--border); }
-.tag.disabled { background: var(--red-bg); color: var(--red); border: 1px solid #e0a0a0; }
 
-.ex-actions { display: flex; gap: 2px; flex-shrink: 0; }
 .icon-btn {
   width: 30px; height: 30px; display: flex; align-items: center; justify-content: center;
   border: none; background: transparent; cursor: pointer;
@@ -164,79 +147,9 @@ body {
   transition: all 0.1s;
 }
 .icon-btn:active { background: var(--surface2); color: var(--text); }
-.icon-btn.red:active { background: var(--red-bg); color: var(--red); }
 
 /* Empty state */
 .empty { text-align: center; padding: 40px 16px; color: var(--text3); font-size: 13px; }
-
-/* Avoid pairs */
-.avoid-item {
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 10px 12px; background: var(--surface);
-  border: 1px solid var(--border); border-radius: var(--radius);
-  margin-bottom: 6px; font-size: 13px; gap: 8px;
-}
-.avoid-names { flex: 1; min-width: 0; line-height: 1.4; }
-.avoid-sep { font-family: var(--mono); font-size: 11px; color: var(--text3); margin: 0 4px; }
-
-/* Toggle */
-.toggle {
-  width: 40px; height: 24px; border-radius: 12px;
-  background: var(--surface2); border: 1px solid var(--border2);
-  cursor: pointer; position: relative; transition: background 0.2s; flex-shrink: 0;
-}
-.toggle.on { background: var(--green); border-color: var(--green); }
-.toggle::after {
-  content: ''; position: absolute;
-  width: 18px; height: 18px; border-radius: 50%; background: white;
-  top: 2px; left: 2px; transition: left 0.2s;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
-}
-.toggle.on::after { left: 18px; }
-
-/* Modal */
-.modal-bg {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.4);
-  display: flex; align-items: flex-end; justify-content: center;
-  z-index: 100; padding: 0;
-}
-@media (min-width: 500px) { .modal-bg { align-items: center; padding: 1rem; } }
-.modal {
-  background: var(--surface); width: 100%; max-width: 520px;
-  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
-  padding: 20px 20px 32px;
-  max-height: 92dvh; overflow-y: auto;
-}
-@media (min-width: 500px) { .modal { border-radius: var(--radius-lg); padding: 24px; } }
-.modal-handle {
-  width: 36px; height: 4px; background: var(--border2);
-  border-radius: 2px; margin: 0 auto 16px;
-}
-@media (min-width: 500px) { .modal-handle { display: none; } }
-.modal h2 { font-size: 16px; font-weight: 500; margin-bottom: 16px; }
-
-/* Form fields */
-.field { margin-bottom: 14px; }
-.field label { display: block; font-size: 12px; font-weight: 500; color: var(--text2); margin-bottom: 5px; text-transform: uppercase; letter-spacing: 0.05em; font-family: var(--mono); }
-.field input, .field textarea, .field select {
-  width: 100%; padding: 9px 12px;
-  border: 1px solid var(--border2); border-radius: var(--radius);
-  background: var(--bg); font-family: var(--sans); font-size: 14px;
-  color: var(--text); outline: none; appearance: none;
-}
-.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--text); }
-.field textarea { min-height: 80px; resize: vertical; }
-
-.tag-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-.tag-chip {
-  font-size: 12px; padding: 4px 11px; border-radius: 20px;
-  border: 1px solid var(--border2); background: var(--surface);
-  cursor: pointer; font-family: var(--mono); color: var(--text2); transition: all 0.1s;
-}
-.tag-chip.on { background: var(--text); color: var(--bg); border-color: transparent; }
-
-.modal-footer { display: flex; gap: 8px; margin-top: 18px; }
-.modal-footer .btn { flex: 1; justify-content: center; padding: 11px; }
 
 /* Complete banner */
 .complete-banner {
@@ -245,18 +158,7 @@ body {
   text-align: center; margin-bottom: 16px;
 }
 .complete-banner strong { color: var(--green); font-size: 15px; display: block; }
-.complete-banner small { color: var(--green); font-size: 12px; font-family: var(--mono); }
-
-/* Category tabs */
-.cat-tabs { display: flex; margin-bottom: 16px; border: 1px solid var(--border2); border-radius: var(--radius); overflow: hidden; }
-.cat-tab {
-  flex: 1; padding: 9px 12px; text-align: center;
-  background: var(--surface); border: none; cursor: pointer;
-  font-family: var(--sans); font-size: 13px; color: var(--text2);
-  transition: all 0.15s;
-}
-.cat-tab + .cat-tab { border-left: 1px solid var(--border2); }
-.cat-tab.active { background: var(--text); color: var(--bg); }
+.complete-banner .btn { margin-top: 10px; }
 
 /* Loading */
 .loading { text-align: center; padding: 60px 16px; color: var(--text3); font-family: var(--mono); font-size: 13px; }
@@ -273,7 +175,6 @@ body {
 .overview { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
 .overview-count { font-size: 15px; color: var(--text2); }
 .overview-count strong { font-size: 26px; font-weight: 500; color: var(--text); letter-spacing: -0.02em; }
-.next-cycle { width: 100%; justify-content: center; padding: 12px; margin-bottom: 16px; font-size: 15px; }
 
 /* Totals per type */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
@@ -296,6 +197,7 @@ body {
   border-radius: var(--radius-lg);
   padding: 12px 10px;
   text-align: center;
+  font-family: var(--sans); color: var(--text);
   cursor: pointer;
   transition: border-color 0.2s, background 0.1s;
 }
@@ -303,8 +205,9 @@ body {
 @media (hover: hover) { .family-tile:hover { border-color: var(--text); } }
 .family-tile.complete { background: var(--green-bg); border-color: var(--green-border); }
 .family-tile.complete .family-progress { color: var(--green); }
+.family-icon, .family-name, .family-progress { display: block; }
 .family-icon { width: 64px; height: 64px; margin: 0 auto 8px; overflow: hidden; }
-.family-icon img {
+.family-icon img, .step-icon img, .player-icon img {
   width: 100%; height: 100%; object-fit: contain;
   /* The icons come from different sets: render them all as dark line art on the tile color */
   filter: grayscale(1) brightness(0.7) contrast(4);
@@ -333,6 +236,77 @@ body {
   transition: background 0.1s;
 }
 .back-btn:active { background: var(--surface2); }
+
+/* Session card on the home screen */
+.session-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 18px 16px; margin-bottom: 22px;
+}
+.session-title { font-size: 20px; font-weight: 500; letter-spacing: -0.02em; }
+.session-sub { font-size: 14px; color: var(--text2); margin-bottom: 14px; }
+.segmented { display: flex; border: 1px solid var(--border2); border-radius: var(--radius); overflow: hidden; }
+.segmented button {
+  flex: 1; padding: 11px 8px; border: none; background: var(--surface);
+  font-family: var(--sans); font-size: 14px; color: var(--text2); cursor: pointer;
+}
+.segmented button + button { border-left: 1px solid var(--border2); }
+.segmented button.on { background: var(--green-bg); color: var(--green); font-weight: 500; }
+.easy { display: flex; align-items: center; gap: 9px; padding: 12px 0; font-size: 14px; color: var(--text2); cursor: pointer; }
+.easy input { width: 18px; height: 18px; accent-color: var(--green); }
+.btn.big { width: 100%; justify-content: center; padding: 13px; font-size: 16px; }
+.btn.small { padding: 6px 11px; align-self: center; }
+.link-btn {
+  border: none; background: none; padding: 10px; color: var(--text2);
+  font-family: var(--sans); font-size: 13px; text-decoration: underline; cursor: pointer;
+}
+.session-card .link-btn { display: block; margin: 6px auto -8px; }
+.library-link { width: 100%; justify-content: space-between; padding: 12px 14px; font-size: 14px; margin-bottom: 12px; }
+.muted { color: var(--text2); font-size: 13px; }
+
+/* Library */
+.search {
+  width: 100%; padding: 11px 13px; margin-bottom: 12px;
+  border: 1px solid var(--border2); border-radius: var(--radius);
+  background: var(--surface); font-family: var(--sans); font-size: 16px; color: var(--text);
+}
+.chip { padding: 7px 13px; font-size: 13px; }
+.ex-card.paused .ex-name, .ex-card.paused .ex-notes { opacity: 0.5; }
+.pause-btn { background: transparent; color: var(--text2); border: 1px dashed var(--border2); font-family: var(--sans); cursor: pointer; position: relative; }
+.pause-btn::before { content: ''; position: absolute; inset: -9px -4px; } /* larger tap area */
+.icon-btn.star { width: 40px; height: 40px; margin: -6px -6px 0 0; font-size: 21px; flex-shrink: 0; }
+.star.on, .focus-mark { color: var(--amber); }
+
+/* Session plan and player */
+.step-icon { width: 38px; height: 38px; flex-shrink: 0; overflow: hidden; }
+.sticky-actions {
+  position: sticky; bottom: 0; display: flex; gap: 8px; margin-top: 16px;
+  padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); background: var(--bg);
+}
+.sticky-actions .btn { flex: 1; justify-content: center; padding: 13px; font-size: 15px; }
+.player-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.segments { display: flex; gap: 4px; margin-bottom: 20px; }
+.segments i { flex: 1; height: 5px; border-radius: 3px; background: var(--border); }
+.segments .done { background: var(--green); }
+.segments .skip { background: var(--text3); }
+.segments .now { background: var(--text); }
+.player { text-align: center; }
+.player-hint { font-size: 14px; color: var(--text2); margin-top: 2px; }
+.player-icon { width: 110px; height: 110px; margin: 14px auto 8px; overflow: hidden; }
+.player-name { font-size: 25px; font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; }
+.player-notes { font-size: 16px; color: var(--text2); margin: 8px auto 0; max-width: 440px; min-height: 48px; }
+.play-cues { font-size: 14px; color: var(--text2); text-align: left; background: var(--surface2); border-radius: var(--radius); padding: 10px 13px; margin-top: 8px; }
+.play-cues div + div { margin-top: 6px; }
+.play-cues strong { font-weight: 500; color: var(--text); }
+.timer {
+  display: block; margin: 14px auto 18px; padding: 8px 28px; border: none; background: none;
+  font-family: var(--mono); color: var(--text); cursor: pointer;
+}
+.timer strong { display: block; font-size: 50px; font-weight: 400; line-height: 1.1; }
+.timer small { font-size: 12px; color: var(--text2); }
+.timer.over strong { color: var(--green); }
+.player-row { display: flex; gap: 8px; margin-bottom: 8px; }
+.player-row .btn { flex: 1; justify-content: center; padding: 11px; font-size: 14px; }
+.player-next { font-size: 13px; color: var(--text2); margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -350,65 +324,57 @@ body {
 
 </div>
 
-<div id="modal-container"></div>
-
 <script>
 const STORAGE_KEY = 'p3-protocol-v1';
 
+// ── Session settings ───────────────────────────────────────────────────────
+// Phases follow GMB's Prepare, Practice, Play, Push, Ponder, with a stretch
+// part added before Ponder so long holds always come when you are warm.
+const PHASES = {
+  prep:     { label: 'Prep',     hint: 'Easy movement to warm up what you need today' },
+  practice: { label: 'Practice', hint: 'Slow and controlled. Quality first, rest when you need to' },
+  play:     { label: 'Play',     hint: 'Explore and combine. There is no wrong way' },
+  push:     { label: 'Push',     hint: 'Work hard, but stop while your form is still good' },
+  stretch:  { label: 'Stretch',  hint: 'You are warm now. Breathe out into each position' },
+};
+const PHASE_ORDER = Object.keys(PHASES);
+
+// Minutes per phase for each session length
+const BUDGETS = {
+  15: { prep: 3, practice: 4,  play: 2, push: 2, stretch: 4 },
+  30: { prep: 5, practice: 9,  play: 4, push: 4, stretch: 8 },
+  45: { prep: 8, practice: 14, play: 5, push: 6, stretch: 12 },
+};
+
+const FOCUS_WEIGHT = 3;   // a focus exercise outranks others this many times over; works out to roughly twice as often
+const UNSEEN_AGE = 12;    // never-done exercises count as this many sessions old
+
+const PLAY_PROMPTS = [
+  'Alternate them: a few reps of one, straight into the other.',
+  'Go as slowly and quietly as you can, then speed one of them up.',
+  'Change direction every few steps, and lead with your weaker side.',
+  'Find your own transition between the two and make it smooth.',
+];
+
+// Developmental order: from the floor up
+const FAMILY_NAMES = ['Supine', 'Side Lying', 'Prone', 'Sitting', 'Quadruped', 'Lunge', 'Squat', 'Standing', 'Walking & Favorites'];
+const FAMILY_DISPLAY_NAMES = { 'Side Lying': 'Side-lying', 'Walking & Favorites': 'Walking' };
+const FAMILY_ICONS = {
+  'Supine': 'Supine.png', 'Side Lying': 'Side_lying.jpg', 'Prone': 'Prone.jpg',
+  'Sitting': 'Sitting.jpg', 'Quadruped': 'Quadruped.jpg', 'Lunge': 'Lunge.jpg',
+  'Squat': 'Squat.jpg', 'Standing': 'Standing.jpg', 'Walking & Favorites': 'Walking.jpg',
+};
+
 // ── Utils ──────────────────────────────────────────────────────────────────
 function uid() { return Math.random().toString(36).slice(2) + Date.now().toString(36); }
-
-function shuffle(arr) {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
-function isBlocked(a, b, pairs) {
-  return pairs.some(p => (p.a === a && p.b === b) || (p.a === b && p.b === a));
-}
-
-function sharePositionTag(idA, idB) {
-  if (!state) return false;
-  const a = exById(idA), b = exById(idB);
-  if (!a || !b) return false;
-  return a.family === b.family;
-}
-
-function constrainedShuffle(ids, pairs) {
-  if (ids.length <= 2) return shuffle(ids);
-  let best = shuffle(ids), bestV = Infinity;
-  for (let t = 0; t < 150; t++) {
-    const rem = shuffle(ids), res = [];
-    while (rem.length) {
-      const prev = res[res.length - 1];
-      const vi = rem.findIndex(id => !prev || (!isBlocked(prev, id, pairs) && !sharePositionTag(prev, id)));
-      const pi = vi >= 0 ? vi : 0;
-      res.push(rem[pi]); rem.splice(pi, 1);
-    }
-    let v = 0;
-    for (let i = 1; i < res.length; i++) {
-      if (isBlocked(res[i - 1], res[i], pairs)) v++;
-      if (sharePositionTag(res[i - 1], res[i])) v++;
-    }
-    if (v < bestV) { best = res; bestV = v; if (v === 0) break; }
-  }
-  return best;
-}
-
-function buildOrder(exercises, pairs) {
-  return {
-    foundation: shuffle(exercises.filter(e => e.category === 'foundation').map(e => e.id)),
-    movement: shuffle(exercises.filter(e => e.category === 'movement').map(e => e.id)),
-    stretch: shuffle(exercises.filter(e => e.category === 'stretch').map(e => e.id)),
-  };
-}
-
 function esc(s) {
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+function sum(arr, fn) { return arr.reduce((t, x) => t + fn(x), 0); }
+function familyLabel(f) { return FAMILY_DISPLAY_NAMES[f] || f; }
+function familyIcon(f) {
+  return `<img src="Icons/${FAMILY_ICONS[f] || 'Standing.jpg'}" alt="${esc(familyLabel(f))}">`;
 }
 
 // ── State ──────────────────────────────────────────────────────────────────
@@ -416,25 +382,13 @@ let state = null;
 
 function loadState() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return null;
-    const s = JSON.parse(raw);
-    if (!s.exercises) return null;
-    return s;
+    const s = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    return s && s.exercises ? s : null;
   } catch { return null; }
 }
 
 function saveState() {
   try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
-}
-
-function createState(exercises) {
-  return {
-    version: 2, cycle: 1,
-    exercises,
-    order: buildOrder(exercises, []),
-    completed: {},
-  };
 }
 
 // Data saved before families existed has position tags instead of family/subcategory,
@@ -446,8 +400,7 @@ const TAG_TO_FAMILY = {
   'Squat': 'Squat', 'Standing': 'Standing', 'Walking': 'Walking & Favorites'
 };
 
-function upgradeExercises(s) {
-  if (s.exercises.every(e => e.family)) return false;
+function upgradeState(s) {
   s.exercises = s.exercises.map(e => {
     if (e.family) return e;
     const tags = e.tags || [];
@@ -457,313 +410,622 @@ function upgradeExercises(s) {
       ...e, category,
       // Untagged exercises go under favorites so they stay visible
       family: tag ? TAG_TO_FAMILY[tag] : 'Walking & Favorites',
-      subcategory: category.charAt(0).toUpperCase() + category.slice(1),
+      subcategory: cap(category),
       notes: e.notes || '',
     };
   });
-  s.order = buildOrder(s.exercises, []);
-  s.version = 2;
-  return true;
+  if (!(s.version >= 3)) {
+    s.exercises.forEach(e => {
+      if (e.enabled === false) e.mode = 'paused'; // the old "disabled" switch
+      delete e.enabled;
+    });
+    delete s.order;
+    s.sessionNo = 1;
+    s.last = {};
+    Object.keys(s.completed || {}).forEach(id => { if (s.completed[id]) s.last[id] = { s: 0 }; });
+    s.version = 3;
+  }
+  s.cycle = s.cycle || 1;
+  s.completed = s.completed || {};
+  s.prefs = s.prefs || { mins: 15, easy: false };
+  s.log = s.log || [];
+}
+
+// Bring saved exercises in line with exercises.json. Matching is by name, so progress,
+// focus and your own edited notes are kept.
+function syncLibrary(library) {
+  const byName = new Map(state.exercises.map(e => [e.name, e]));
+  library.forEach(item => {
+    const ex = byName.get(item.name);
+    if (!ex) {
+      state.exercises.push({ ...item, id: uid(), lib: true, libNotes: item.notes, added: state.sessionNo });
+      return;
+    }
+    const edited = ex.notes && ex.notes !== (ex.libNotes === undefined ? item.notes : ex.libNotes);
+    const notes = edited ? ex.notes : item.notes;
+    delete ex.flow; delete ex.source;
+    Object.assign(ex, item, { notes, lib: true, libNotes: item.notes });
+  });
+  const names = new Set(library.map(i => i.name));
+  state.exercises = state.exercises.filter(e => !e.lib || names.has(e.name));
 }
 
 function exById(id) { return state.exercises.find(e => e.id === id); }
+function active() { return state.exercises.filter(e => e.mode !== 'paused'); }
+function phaseOf(e) { return e.phase || (e.category === 'stretch' ? 'stretch' : 'practice'); }
+function levelOf(e) { return e.level || 2; }
+function minsOf(e) { return e.mins || 2; }
 
-// ── Bootstrap ──────────────────────────────────────────────────────────────
-async function init() {
-  state = loadState();
-  if (!state) {
-    try {
-      const res = await fetch('./exercises.json');
-      const data = await res.json();
-      const exercises = data.map(e => ({ ...e, id: uid() }));
-      state = createState(exercises);
-    } catch (err) {
-      document.getElementById('content').innerHTML =
-        `<div class="empty">Failed to load exercises.json.<br><small>${err.message}</small></div>`;
-      return;
-    }
-    saveState();
+function setDone(id, done) {
+  if (!!state.completed[id] === done && (!done || (state.last[id] || {}).s === state.sessionNo)) return;
+  if (done) {
+    state.completed[id] = true;
+    const prev = state.last[id];
+    state.last[id] = { s: state.sessionNo, prev: prev ? prev.s : null };
   } else {
-    if (upgradeExercises(state)) saveState();
-    // Rebuild order if exercise structure has changed
-    const savedIds = new Set([...(state.order.foundation || []), ...(state.order.movement || []), ...(state.order.stretch || [])]);
-    const currentIds = new Set(state.exercises.map(e => e.id));
-    const hasChanges = [...currentIds].some(id => !savedIds.has(id)) ||
-      [...savedIds].some(id => !currentIds.has(id));
-    if (!state.order || hasChanges) {
-      state.order = buildOrder(state.exercises, []);
+    delete state.completed[id];
+    const last = state.last[id];
+    // Undoing a check from this session puts the exercise back where it was in the rotation
+    if (last && last.s === state.sessionNo) {
+      if (last.prev == null) delete state.last[id]; else state.last[id] = { s: last.prev };
     }
   }
-  render();
 }
 
-// ── UI state ───────────────────────────────────────────────────────────────
-let checklistCat = 'foundation';
-let searchQ = '';
-let modal = null;
-let selectedFamily = null;
-let tagFilter = null;
-
-// Family icons mapping - use image files from Icons folder
-const FAMILY_ICONS = {
-  'Supine': `<img src="Icons/Supine.png" alt="Supine">`,
-  'Side-lying': `<img src="Icons/Side_lying.jpg" alt="Side-lying">`,
-  'Prone': `<img src="Icons/Prone.jpg" alt="Prone">`,
-  'Sitting': `<img src="Icons/Sitting.jpg" alt="Sitting">`,
-  'Quadruped': `<img src="Icons/Quadruped.jpg" alt="Quadruped">`,
-  'Lunge': `<img src="Icons/Lunge.jpg" alt="Lunge">`,
-  'Squat': `<img src="Icons/Squat.jpg" alt="Squat">`,
-  'Standing': `<img src="Icons/Standing.jpg" alt="Standing">`,
-  'Walking': `<img src="Icons/Walking.jpg" alt="Walking">`
-};
-
-const FAMILY_NAMES = ['Supine', 'Side Lying', 'Prone', 'Sitting', 'Quadruped', 'Lunge', 'Squat', 'Standing', 'Walking & Favorites'];
-
-const FAMILY_DISPLAY_NAMES = {
-  'Side Lying': 'Side-lying',
-  'Walking & Favorites': 'Walking'
-};
-
-function normalizeFamilyName(family) {
-  return FAMILY_DISPLAY_NAMES[family] || family;
+// ── Session generator ──────────────────────────────────────────────────────
+// Sessions since you last did it. Everything you leave out keeps getting older,
+// so every exercise reaches the top eventually, focus or not.
+function age(e) {
+  const last = state.last[e.id];
+  return last ? state.sessionNo - last.s : UNSEEN_AGE + state.sessionNo - (e.added || 0);
 }
 
-// ── Counts ─────────────────────────────────────────────────────────────────
-function countDone(cat) {
-  return (state.order[cat] || []).filter(id => state.completed[id]).length;
+function pickExercise(phase, opts) {
+  const { exclude, families, joints, maxLevel, room, must } = opts;
+  let best = null, bestScore = -1;
+  active().forEach(e => {
+    if (phaseOf(e) !== phase || exclude.has(e.id) || levelOf(e) > maxLevel || minsOf(e) > room) return;
+    if (must && !(e.joints || []).includes(must)) return;
+    const overlap = (e.joints || []).filter(j => joints.has(j)).length;
+    const score = age(e) * (e.mode === 'focus' ? FOCUS_WEIGHT : 1)
+      * (1 + 0.4 * overlap)                    // warm up what the session will load
+      / (1 + (families[e.family] || 0))        // spread over the families
+      * (0.85 + Math.random() * 0.3);
+    if (score > bestScore) { best = e; bestScore = score; }
+  });
+  return best;
 }
-function countTotal(cat) {
-  return (state.order[cat] || []).length;
+
+function toStep(e, phase) { return { id: e.id, phase, mins: minsOf(e) }; }
+
+function playStep(practiceIds, mins, avoid) {
+  const flows = active().filter(e => e.flow && phaseOf(e) === 'practice');
+  // Prefer what was just practiced, then what you already know
+  const rank = e => (practiceIds.includes(e.id) ? 0 : state.last[e.id] ? 1 : 2) + Math.random() * 0.9;
+  const ranked = flows.map(e => [rank(e), e]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  let pair = ranked.slice(0, 2);
+  if (avoid && ranked.length > 2) {
+    const same = p => p.every(e => avoid.includes(e.id));
+    if (same(pair)) pair = [ranked[0], ranked[2]];
+  }
+  if (pair.length < 2) return null;
+  const prompt = PLAY_PROMPTS[Math.floor(Math.random() * PLAY_PROMPTS.length)];
+  return { phase: 'play', ids: pair.map(e => e.id), prompt, mins };
+}
+
+function buildSession(mins, easy, avoidIds = []) {
+  const budget = { ...BUDGETS[mins] };
+  if (easy) { budget.prep += 1; budget.stretch += budget.push - 1; budget.push = 0; }
+  const maxLevel = easy ? 2 : 3;
+  const exclude = new Set(avoidIds), families = {}, joints = new Set();
+  const picked = {};
+
+  const fill = (phase, minutes, useJoints) => {
+    const steps = picked[phase] = [];
+    let room = minutes;
+    while (room > 0) {
+      const opts = {
+        exclude, families, joints: useJoints ? joints : new Set(), room: room + 1,
+        maxLevel: phase === 'prep' && !steps.length ? 1 : maxLevel,
+      };
+      // Never load cold wrists: Bear, Crab and friends always get a wrist warm-up first
+      const wrists = useJoints && !steps.length && joints.has('wrists');
+      const e = (wrists && pickExercise(phase, { ...opts, must: 'wrists' })) || pickExercise(phase, opts)
+        // A small or mostly paused library can run out when asking for a different session
+        || (avoidIds.length && pickExercise(phase, { ...opts, exclude: new Set(Object.values(picked).flat().map(x => x.id)) }));
+      if (!e) break;
+      steps.push(e);
+      exclude.add(e.id);
+      families[e.family] = (families[e.family] || 0) + 1;
+      room -= minsOf(e);
+    }
+    return Math.min(room, 0);
+  };
+
+  // The main work is chosen first, so Prep can warm up the joints it needs
+  let over = fill('practice', budget.practice);
+  if (budget.push) over += fill('push', budget.push);
+  [...picked.practice, ...(picked.push || [])].forEach(e => (e.joints || []).forEach(j => joints.add(j)));
+  over += fill('prep', budget.prep, true);
+  fill('stretch', Math.max(budget.stretch + over, 2));
+
+  const rank = e => FAMILY_NAMES.indexOf(e.family);
+  const easyFirst = (a, b) => levelOf(a) - levelOf(b) || rank(a) - rank(b);
+  const deepFirst = (a, b) => levelOf(b) - levelOf(a) || rank(b) - rank(a); // ends easy, on the floor
+  const steps = [];
+  PHASE_ORDER.forEach(phase => {
+    if (phase === 'play') {
+      const p = playStep(picked.practice.map(e => e.id), budget.play);
+      if (p) steps.push(p);
+      return;
+    }
+    (picked[phase] || []).sort(phase === 'stretch' ? deepFirst : easyFirst)
+      .forEach(e => steps.push(toStep(e, phase)));
+  });
+  return { mins, easy, steps, at: Date.now(), current: 0, started: false };
+}
+
+function swapStep(i) {
+  const s = state.session, step = s.steps[i];
+  if (step.phase === 'play') {
+    const fresh = playStep([], step.mins, step.ids);
+    if (fresh) s.steps[i] = fresh;
+    return;
+  }
+  const families = {};
+  s.steps.forEach((x, j) => { if (x.id && j !== i) { const f = exById(x.id).family; families[f] = (families[f] || 0) + 1; } });
+  const inSession = s.steps.filter(x => x.id).map(x => x.id);
+  const tried = [...(step.tried || []), step.id];
+  const opts = {
+    families, joints: new Set(), room: step.mins + 1,
+    maxLevel: i === 0 ? 1 : s.easy ? 2 : 3,
+  };
+  let next = pickExercise(step.phase, { ...opts, exclude: new Set([...inSession, ...tried]) });
+  let seen = tried;
+  if (!next) { // been through them all, start over
+    next = pickExercise(step.phase, { ...opts, exclude: new Set(inSession) });
+    seen = [];
+  }
+  if (next) s.steps[i] = { ...toStep(next, step.phase), tried: seen };
+}
+
+function stepInfo(step) {
+  if (step.phase === 'play') {
+    const [a, b] = step.ids.map(exById);
+    return { name: `${a.name} + ${b.name}`, notes: step.prompt, family: a.family };
+  }
+  return exById(step.id);
+}
+
+// ── Cycle ──────────────────────────────────────────────────────────────────
+function progress(list) {
+  return { done: list.filter(e => state.completed[e.id]).length, total: list.length };
 }
 function allDone() {
-  return countDone('foundation') === countTotal('foundation') &&
-    countDone('movement') === countTotal('movement') &&
-    countDone('stretch') === countTotal('stretch') &&
-    countTotal('foundation') + countTotal('movement') + countTotal('stretch') > 0;
+  const p = progress(active());
+  return p.total > 0 && p.done === p.total;
 }
+function startNextCycle() { state.cycle++; state.completed = {}; }
 
-// ── Render ─────────────────────────────────────────────────────────────────
+// ── Rendering ──────────────────────────────────────────────────────────────
+let view = 'home';          // home, plan, player, ponder, family, library
+let selectedFamily = null;
+let searchQ = '';
+let filter = 'all';
+let flash = '';             // one-off message on the home screen
+
 function render() {
   document.getElementById('cycle-pill').textContent = `cycle ${state.cycle}`;
-
-  const content = document.getElementById('content');
-  content.innerHTML = renderChecklistShell();
-  
-  // Set search value and attach listener — does NOT trigger re-render
+  const views = { home: renderHome, plan: renderPlan, player: renderPlayer, ponder: renderPonder, family: renderFamily, library: renderLibrary };
+  document.getElementById('content').innerHTML = views[view]();
   const inp = document.getElementById('search-input');
   if (inp) {
     inp.value = searchQ;
-    inp.addEventListener('input', e => {
-      searchQ = e.target.value;
-      refreshList();
-    });
+    // Only the list is refreshed, so the input keeps its focus while typing
+    inp.addEventListener('input', e => { searchQ = e.target.value; refreshList(); });
   }
-  refreshList();
-
-  document.getElementById('modal-container').innerHTML = modal ? renderModal() : '';
 }
 
-// Partial refresh — only updates exercise list + progress, never touches search input
-function refreshList() {
-  const listEl = document.getElementById('exercise-list');
-  if (listEl) listEl.innerHTML = renderExerciseList();
-
-  if (selectedFamily) {
-    const exs = state.exercises.filter(e => e.family === selectedFamily);
-    const done = exs.filter(e => state.completed[e.id]).length;
-    const fill = document.getElementById('progress-fill');
-    const count = document.getElementById('family-count');
-    if (fill) fill.style.width = (exs.length ? Math.round(done / exs.length * 100) : 0) + '%';
-    if (count) count.textContent = `${done}/${exs.length}`;
-  }
-
-  // Banner + next cycle
-  const banner = document.getElementById('complete-banner');
-  const nextBtn = document.getElementById('next-cycle-btn');
-  if (banner) banner.style.display = allDone() ? 'block' : 'none';
-  if (nextBtn) nextBtn.style.display = allDone() ? 'inline-flex' : 'none';
+function go(v) {
+  if (v !== 'player') { stopTimer(); letSleep(); }
+  view = v;
+  render();
+  window.scrollTo(0, 0);
 }
 
-// ── Checklist shell (rendered once per tab switch) ─────────────────────────
-function renderChecklistShell() {
-  const doneF = countDone('foundation'), totF = countTotal('foundation');
-  const doneM = countDone('movement'), totM = countTotal('movement');
-  const doneS = countDone('stretch'), totS = countTotal('stretch');
-  const cat = checklistCat;
-  const done = doneF + doneM + doneS, total = totF + totM + totS;
-  const pct = total ? Math.round(done / total * 100) : 0;
+function bar(done, total) {
+  return `<div class="progress-bar"><div class="progress-fill" style="width:${total ? Math.round(done / total * 100) : 0}%"></div></div>`;
+}
 
-  // If a family is selected, show family view
-  if (selectedFamily) {
-    const familyExercises = state.exercises.filter(e => 
-      e.family === selectedFamily
-    );
-    const familyDone = familyExercises.filter(e => state.completed[e.id]).length;
-    const familyTotal = familyExercises.length;
-    const familyPct = familyTotal > 0 ? Math.round(familyDone / familyTotal * 100) : 0;
+function starButton(e) {
+  const on = e.mode === 'focus';
+  return `<button class="icon-btn star ${on ? 'on' : ''}" onclick="toggleMode('${e.id}','focus')" aria-pressed="${on}"
+    aria-label="Focus on ${esc(e.name)}" title="${on ? 'Focus: comes up more often' : 'Focus on this'}">${on ? '★' : '☆'}</button>`;
+}
 
-    return `
-  <button class="back-btn" onclick="selectFamily(null)">← All families</button>
+function renderHome() {
+  const act = active(), all = progress(act);
+  const s = state.session, focus = act.filter(e => e.mode === 'focus').length;
+  const last = state.log[state.log.length - 1];
+  const sessionCard = s ? `
+    <div class="session-title">${s.started ? 'Session in progress' : 'Your session is ready'}</div>
+    <div class="session-sub">${s.steps.filter(x => x.status).length} of ${s.steps.length} steps, about ${sum(s.steps, x => x.mins)} min</div>
+    <button class="btn primary big" onclick="resumeSession()">${s.started ? 'Resume' : 'View session'}</button>
+    <button class="link-btn" onclick="discardSession()">Discard it</button>` : `
+    <div class="session-title">Ready for a session?</div>
+    <div class="session-sub">${last ? `Last one: ${daysAgo(last.at)}, ${last.n} exercises${last.feel ? `, felt ${last.feel}` : ''}` : 'Warm up, practice, play, push, stretch'}</div>
+    <div class="segmented" role="group" aria-label="Session length">
+      ${Object.keys(BUDGETS).map(m => `<button class="${+m === state.prefs.mins ? 'on' : ''}" aria-pressed="${+m === state.prefs.mins}" onclick="setPref('mins',${m})">${m} min</button>`).join('')}
+    </div>
+    <label class="easy"><input type="checkbox" ${state.prefs.easy ? 'checked' : ''} onchange="setPref('easy',this.checked)"> Take it easy today (no Push, nothing hard)</label>
+    <button class="btn primary big" onclick="suggest()">Suggest a session</button>`;
 
-  <div class="section-header" style="margin-top:4px">
-    <span class="family-title">${normalizeFamilyName(selectedFamily)}</span>
-    <span class="section-count" id="family-count">${familyDone}/${familyTotal}</span>
-  </div>
-
-  <div class="progress-wrap">
-    <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:${familyPct}%"></div></div>
-  </div>
-
-  <div id="exercise-list"></div>`;
-  }
-
-  // Show family selection grid
   return `
-  <div id="complete-banner" class="complete-banner" style="display:${allDone() ? 'block' : 'none'}">
-    <strong>Session complete!</strong>
-    <small>Cycle ${state.cycle} done — ${totF + totM + totS} exercises</small>
-  </div>
-
-  <button id="next-cycle-btn" class="btn primary next-cycle" onclick="nextCycle()" style="display:${allDone() ? 'inline-flex' : 'none'}">Next cycle →</button>
+  ${flash ? `<div class="complete-banner"><strong>${esc(flash)}</strong></div>` : ''}
+  ${allDone() ? `<div class="complete-banner"><strong>Every exercise done!</strong>
+    <button class="btn primary" onclick="nextCycle()">Start cycle ${state.cycle + 1}</button></div>` : ''}
+  <div class="session-card">${sessionCard}</div>
 
   <div class="overview">
-    <div class="overview-count"><strong>${done}</strong> of ${total} done</div>
+    <div class="overview-count"><strong>${all.done}</strong> of ${all.total} done this cycle</div>
     <button class="btn" onclick="clearAll()">Clear</button>
   </div>
-  <div class="progress-wrap">
-    <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
-  </div>
+  <div class="progress-wrap">${bar(all.done, all.total)}</div>
+
+  <button class="btn library-link" onclick="openLibrary()">
+    <span>All exercises</span><span class="muted">${focus ? `★ ${focus} in focus` : 'Search, set focus or pause'} →</span>
+  </button>
 
   <div class="family-grid">
-    ${FAMILY_NAMES.map(family => {
-      const familyExercises = state.exercises.filter(e => e.family === family);
-      const doneCount = familyExercises.filter(e => state.completed[e.id]).length;
-      const totalCount = familyExercises.length;
-      const icon = FAMILY_ICONS[normalizeFamilyName(family)] || FAMILY_ICONS['Standing'];
-      
-      const familyPct = totalCount ? Math.round(doneCount / totalCount * 100) : 0;
-      const complete = totalCount > 0 && doneCount === totalCount;
-
-      return `<div class="family-tile ${complete ? 'complete' : ''}" onclick="selectFamily('${esc(family)}')">
-        <div class="family-icon">${icon}</div>
-        <div class="family-name">${normalizeFamilyName(family)}</div>
-        <div class="family-progress">${complete ? '✓ ' : ''}${doneCount}/${totalCount}</div>
-        <div class="progress-bar"><div class="progress-fill" style="width:${familyPct}%"></div></div>
-      </div>`;
+    ${FAMILY_NAMES.map(f => {
+      const p = progress(act.filter(e => e.family === f));
+      const complete = p.total > 0 && p.done === p.total;
+      return `<button class="family-tile ${complete ? 'complete' : ''}" onclick="openFamily('${esc(f)}')">
+        <span class="family-icon">${familyIcon(f)}</span>
+        <span class="family-name">${esc(familyLabel(f))}</span>
+        <span class="family-progress">${complete ? '✓ ' : ''}${p.done}/${p.total}</span>
+        ${bar(p.done, p.total)}
+      </button>`;
     }).join('')}
   </div>
 
   <div class="stats">
-    <div class="stat foundation"><strong>${doneF}/${totF}</strong>Foundation</div>
-    <div class="stat movement"><strong>${doneM}/${totM}</strong>Movement</div>
-    <div class="stat stretch"><strong>${doneS}/${totS}</strong>Stretch</div>
+    ${['foundation', 'movement', 'stretch'].map(c => {
+      const p = progress(act.filter(e => e.category === c));
+      return `<div class="stat ${c}"><strong>${p.done}/${p.total}</strong>${cap(c)}</div>`;
+    }).join('')}
   </div>`;
 }
 
-function filteredList(cat) {
-  // If a family is selected, show all exercises for that family regardless of category
-  if (selectedFamily) {
-    let base = state.exercises.filter(e => e.family === selectedFamily);
-    if (searchQ) {
-      const q = searchQ.toLowerCase();
-      base = base.filter(e => e.name.toLowerCase().includes(q) || e.notes.toLowerCase().includes(q));
-    }
-    return base;
-  }
-  
-  // If no family selected, use the original ordering logic
-  let base = state.exercises.filter(e => e.category === cat);
-  const inOrder = new Set(state.order[cat] || []);
-  const ordered = (state.order[cat] || []).map(id => exById(id)).filter(Boolean);
-  const extra = state.exercises.filter(e => e.category === cat && !inOrder.has(e.id));
-  base = [...ordered, ...extra];
-  
-  if (searchQ) {
-    const q = searchQ.toLowerCase();
-    base = base.filter(e => e.name.toLowerCase().includes(q) || e.notes.toLowerCase().includes(q));
-  }
-  return base;
+function daysAgo(t) {
+  const day = d => new Date(d).setHours(0, 0, 0, 0);
+  const n = Math.round((day(Date.now()) - day(t)) / 864e5);
+  return n <= 0 ? 'today' : n === 1 ? 'yesterday' : `${n} days ago`;
 }
 
-function renderExerciseList() {
-  const list = filteredList(checklistCat);
+function renderPlan() {
+  const s = state.session;
+  const fams = new Set(s.steps.filter(x => x.id).map(x => exById(x.id).family));
+  return `
+  <button class="back-btn" onclick="go('home')">← Home</button>
+  <div class="family-title">Today's session</div>
+  <div class="session-sub">About ${sum(s.steps, x => x.mins)} min, ${fams.size} movement families</div>
+  ${PHASE_ORDER.map(phase => {
+    const items = s.steps.map((x, i) => [x, i]).filter(([x]) => x.phase === phase);
+    if (!items.length) return '';
+    return `<div class="section-header"><span class="section-label">${PHASES[phase].label}</span>
+      <span class="section-count">${sum(items, ([x]) => x.mins)} min</span></div>
+      ${items.map(([x, i]) => {
+        const e = stepInfo(x);
+        return `<div class="ex-card">
+          <div class="step-icon">${familyIcon(e.family)}</div>
+          <div class="ex-body">
+            <div class="ex-name">${esc(e.name)}</div>
+            <div class="ex-notes">${x.id ? `${esc(familyLabel(e.family))}, ` : ''}${x.mins} min${e.mode === 'focus' ? ' <span class="focus-mark">★ focus</span>' : ''}</div>
+          </div>
+          <button class="btn small" onclick="swap(${i})" aria-label="Swap ${esc(e.name)}">Swap</button>
+        </div>`;
+      }).join('')}`;
+  }).join('')}
+  <div class="sticky-actions">
+    <button class="btn" onclick="suggest(true)">Suggest another</button>
+    <button class="btn primary" onclick="startSession()">Start</button>
+  </div>`;
+}
+
+function renderPlayer() {
+  const s = state.session, step = s.steps[s.current], e = stepInfo(step), next = s.steps[s.current + 1];
+  return `
+  <div class="player-top">
+    <button class="back-btn" onclick="go('home')">← Home</button>
+    <button class="link-btn" onclick="endSession()">End session</button>
+  </div>
+  <div class="segments">${s.steps.map((x, i) => `<i class="${i === s.current ? 'now' : x.status || ''}"></i>`).join('')}</div>
+  <div class="player">
+    <div class="section-label">${PHASES[step.phase].label}, step ${s.current + 1} of ${s.steps.length}</div>
+    <div class="player-hint">${PHASES[step.phase].hint}</div>
+    <div class="player-icon">${familyIcon(e.family)}</div>
+    <h1 class="player-name">${esc(e.name)}</h1>
+    <div class="player-notes">${esc(e.notes)}</div>
+    ${step.ids ? `<div class="play-cues">${step.ids.map(exById).map(m => `<div><strong>${esc(m.name)}</strong> ${esc(m.notes)}</div>`).join('')}</div>` : ''}
+    <button class="timer" id="timer" onclick="toggleTimer()"></button>
+    <div class="player-row">
+      ${s.current ? `<button class="btn" onclick="stepTo(${s.current - 1})">Back</button>` : ''}
+      <button class="btn" onclick="swap(${s.current})">Swap</button>
+      <button class="btn" onclick="finishStep('skip')">Skip</button>
+    </div>
+    <button class="btn primary big" onclick="finishStep('done')">Done</button>
+    <div class="player-next">${next ? `Next: ${esc(stepInfo(next).name)}` : 'Last one'}</div>
+  </div>`;
+}
+
+function renderPonder() {
+  const done = sessionDone();
+  return `
+  <div class="family-title">Ponder</div>
+  <div class="session-sub">You did ${done.length} exercise${done.length === 1 ? '' : 's'}. How did it feel?</div>
+  <div class="segmented" role="group" aria-label="How it felt">
+    ${['easy', 'good', 'hard'].map(f => `<button class="${state.session.feel === f ? 'on' : ''}" aria-pressed="${state.session.feel === f}" onclick="setFeel('${f}')">${cap(f)}</button>`).join('')}
+  </div>
+  <div class="section-header"><span class="section-label">Want more of something? Star it</span></div>
+  ${done.map(e => `<div class="ex-card"><div class="ex-body"><div class="ex-name">${esc(e.name)}</div></div>${starButton(e)}</div>`).join('')}
+  <div class="sticky-actions">
+    <button class="btn" onclick="stepTo(state.session.current)">Back</button>
+    <button class="btn primary" onclick="finishSession()">Finish</button>
+  </div>`;
+}
+
+function renderFamily() {
+  return `
+  <button class="back-btn" onclick="go('home')">← All families</button>
+  <div class="section-header" style="margin-top:4px">
+    <span class="family-title">${esc(familyLabel(selectedFamily))}</span>
+    <span class="section-count" id="family-count"></span>
+  </div>
+  <div class="progress-wrap" id="family-bar"></div>
+  <div id="exercise-list">${renderList()}</div>`;
+}
+
+const FILTERS = {
+  all: ['All', () => true],
+  focus: ['★ Focus', e => e.mode === 'focus'],
+  paused: ['Paused', e => e.mode === 'paused'],
+  gmb: ['GMB', e => e.source === 'GMB'],
+  prep: ['Prep', e => phaseOf(e) === 'prep'],
+  practice: ['Practice', e => phaseOf(e) === 'practice'],
+  push: ['Push', e => phaseOf(e) === 'push'],
+  stretch: ['Stretch', e => phaseOf(e) === 'stretch'],
+};
+
+function renderLibrary() {
+  return `
+  <button class="back-btn" onclick="go('home')">← Home</button>
+  <div class="family-title" style="margin-bottom:10px">All exercises</div>
+  <div class="info-box">★ Focus makes an exercise come up roughly twice as often. Pause keeps it out of sessions and the cycle.</div>
+  <input class="search" id="search-input" type="search" placeholder="Search name, cue or family" aria-label="Search exercises">
+  <div class="filter-bar">${Object.entries(FILTERS).map(([k, [label]]) =>
+    `<button class="chip ${filter === k ? 'active' : ''}" aria-pressed="${filter === k}" onclick="setFilter('${k}')">${label}</button>`).join('')}</div>
+  <div id="exercise-list">${renderList()}</div>`;
+}
+
+function renderList() {
+  let list;
+  if (view === 'family') {
+    list = state.exercises.filter(e => e.family === selectedFamily);
+  } else {
+    const q = searchQ.trim().toLowerCase();
+    list = state.exercises.filter(FILTERS[filter][1])
+      .filter(e => !q || `${e.name} ${e.notes} ${familyLabel(e.family)}`.toLowerCase().includes(q));
+    list.sort((a, b) => FAMILY_NAMES.indexOf(a.family) - FAMILY_NAMES.indexOf(b.family));
+  }
   if (!list.length) return `<div class="empty">No exercises match.</div>`;
-  return list.map(ex => {
-    const done = !!state.completed[ex.id];
-    const categoryLabel = ex.category.charAt(0).toUpperCase() + ex.category.slice(1);
-    return `<div class="ex-card ${done ? 'done' : ''}">
-      <div class="check ${done ? 'checked' : ''}" onclick="toggleDone('${ex.id}')">${done ? '✓' : ''}</div>
+  return list.map(e => {
+    const done = !!state.completed[e.id], paused = e.mode === 'paused';
+    return `<div class="ex-card ${done ? 'done' : ''} ${paused ? 'paused' : ''}">
+      <button class="check ${done ? 'checked' : ''}" onclick="toggleDone('${e.id}')" aria-pressed="${done}" aria-label="Done: ${esc(e.name)}">${done ? '✓' : ''}</button>
       <div class="ex-body">
-        <div class="ex-name ${done ? 'done' : ''}">${esc(ex.name)}</div>
-        ${ex.notes ? `<div class="ex-notes">${esc(ex.notes)}</div>` : ''}
+        <div class="ex-name ${done ? 'done' : ''}">${esc(e.name)}</div>
+        ${e.notes ? `<div class="ex-notes">${esc(e.notes)}</div>` : ''}
         <div class="ex-tags">
-          <span class="tag ${ex.category}">${categoryLabel}</span>
+          <span class="tag ${e.category}">${cap(e.category)}</span>
+          ${view === 'library' ? `<span class="tag plain">${esc(familyLabel(e.family))}</span>` : ''}
+          ${e.source ? `<span class="tag plain">${esc(e.source)}</span>` : ''}
+          <button class="tag pause-btn" onclick="toggleMode('${e.id}','paused')" aria-pressed="${paused}">${paused ? 'Paused, tap to resume' : 'Pause'}</button>
         </div>
       </div>
+      ${starButton(e)}
     </div>`;
   }).join('');
 }
 
-
-// ── Modal ──────────────────────────────────────────────────────────────────
-function renderModal() {
-  return '';
+function refreshList() {
+  const listEl = document.getElementById('exercise-list');
+  if (listEl) listEl.innerHTML = renderList();
+  if (view === 'family') {
+    const p = progress(active().filter(e => e.family === selectedFamily));
+    document.getElementById('family-count').textContent = `${p.done}/${p.total}`;
+    document.getElementById('family-bar').innerHTML = bar(p.done, p.total);
+  }
 }
 
-function showModal() {
-  document.getElementById('modal-container').innerHTML = renderModal();
-  const bg = document.getElementById('modal-bg');
-  if (bg) bg.addEventListener('click', e => { if (e.target.id === 'modal-bg') closeModal(); });
+// ── Timer ──────────────────────────────────────────────────────────────────
+// Based on the clock, so it stays right when the phone throttles the page.
+let timer = { left: 0, endsAt: null, tick: null };
+let audio = null, wakeLock = null;
+
+function drawTimer() {
+  const el = document.getElementById('timer');
+  if (!el) return;
+  const left = timer.endsAt ? Math.max(0, timer.endsAt - Date.now()) : timer.left;
+  const s = Math.ceil(left / 1000);
+  el.innerHTML = `<strong>${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}</strong><small>${s === 0 ? 'Time. Tap Done when ready' : timer.endsAt ? 'Tap to pause' : 'Tap to start'}</small>`;
+  el.classList.toggle('over', s === 0);
+  if (timer.endsAt && s === 0) { stopTimer(); timer.left = 0; signal(); }
 }
+
+function runTimer(ms) {
+  stopTimer();
+  timer.endsAt = Date.now() + ms;
+  timer.tick = setInterval(drawTimer, 250);
+  keepAwake();
+  drawTimer();
+}
+
+function stopTimer() {
+  clearInterval(timer.tick);
+  if (timer.endsAt) timer.left = Math.max(0, timer.endsAt - Date.now());
+  timer.endsAt = null;
+}
+
+// Browsers only allow sound after a tap, so this is called from the buttons
+function unlockAudio() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    if (audio.state !== 'running') audio.resume();
+  } catch {}
+}
+
+function signal() {
+  if (navigator.vibrate) navigator.vibrate(200);
+  if (!audio) return;
+  const osc = audio.createOscillator(), gain = audio.createGain(), t = audio.currentTime;
+  osc.frequency.value = 660;
+  gain.gain.setValueAtTime(0.2, t);
+  gain.gain.exponentialRampToValueAtTime(0.001, t + 0.6);
+  osc.connect(gain).connect(audio.destination);
+  osc.start(t); osc.stop(t + 0.6);
+}
+
+async function keepAwake() {
+  try { if (!wakeLock || wakeLock.released) wakeLock = await navigator.wakeLock.request('screen'); } catch {}
+}
+function letSleep() { if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; } }
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && view === 'player') { keepAwake(); drawTimer(); }
+});
 
 // ── Actions ────────────────────────────────────────────────────────────────
-window.selectFamily = family => {
-  selectedFamily = family;
-  render();
-};
+function openFamily(f) { selectedFamily = f; go('family'); refreshList(); }
+function openLibrary() { searchQ = ''; filter = 'all'; go('library'); }
+function setFilter(f) { filter = f; render(); }
+function setPref(k, v) { state.prefs[k] = v; saveState(); render(); }
 
-window.setChecklistCat = t => {
-  checklistCat = t;
-  // Update tab active states without full re-render
-  document.querySelectorAll('.cat-tab').forEach(el => {
-    el.classList.toggle('active', el.id === 'cat-tab-' + t);
-  });
-  refreshList();
-};
+function suggest(different) {
+  flash = '';
+  const avoid = different ? state.session.steps.filter(x => x.id).map(x => x.id) : [];
+  const s = buildSession(state.prefs.mins, state.prefs.easy, avoid);
+  if (!s.steps.length) { flash = 'Everything is paused. Resume some exercises first.'; go('home'); return; }
+  state.session = s;
+  saveState(); go('plan');
+}
 
-window.toggleDone = id => {
-  state.completed[id] = !state.completed[id];
-  saveState(); refreshList();
-};
+function swap(i) {
+  if (view === 'player') unlockAudio();
+  const old = state.session.steps[i];
+  if (old.status === 'done' && old.id) setDone(old.id, false);
+  swapStep(i);
+  saveState();
+  if (view === 'player') stepTo(i); else render();
+}
 
-window.clearAll = () => { state.completed = {}; saveState(); render(); };
+function resumeSession() { if (state.session.started) stepTo(state.session.current); else go('plan'); }
+function startSession() { state.session.started = true; stepTo(0); }
 
+function stepTo(i) {
+  unlockAudio();
+  state.session.current = i;
+  saveState(); go('player');
+  runTimer(state.session.steps[i].mins * 60000);
+}
 
-window.nextCycle = () => {
-  state.cycle++;
-  state.order = buildOrder(state.exercises, []);
+function toggleTimer() {
+  unlockAudio();
+  if (timer.endsAt) { stopTimer(); drawTimer(); }
+  else runTimer(timer.left > 0 ? timer.left : state.session.steps[state.session.current].mins * 60000);
+}
+
+function finishStep(status) {
+  const s = state.session, step = s.steps[s.current];
+  step.status = status;
+  if (step.id) setDone(step.id, status === 'done');
+  if (s.current < s.steps.length - 1) stepTo(s.current + 1);
+  else endSession();
+}
+
+function sessionDone() { return state.session.steps.filter(x => x.id && x.status === 'done').map(x => exById(x.id)); }
+
+function endSession() {
+  if (sessionDone().length) { saveState(); go('ponder'); }
+  else discardSession();
+}
+
+function setFeel(f) { state.session.feel = f; saveState(); render(); }
+
+function finishSession() {
+  const s = state.session, n = sessionDone().length;
+  state.log = [...state.log, { at: Date.now(), mins: s.mins, n, feel: s.feel || '' }].slice(-200);
+  state.session = null;
+  state.sessionNo++;
+  flash = 'Session done. Nice work!';
+  if (allDone()) {
+    startNextCycle();
+    flash = `You have done every exercise. Welcome to cycle ${state.cycle}!`;
+  }
+  saveState(); go('home');
+}
+
+function discardSession() {
+  const s = state.session;
+  // Exercises already done still count, so move the rotation along
+  if (s && sessionDone().length) state.sessionNo++;
+  state.session = null;
+  saveState(); go('home');
+}
+
+function toggleMode(id, mode) {
+  const e = exById(id);
+  if (e.mode === mode) delete e.mode; else e.mode = mode;
+  saveState();
+  if (view === 'ponder') render(); else refreshList();
+}
+
+function toggleDone(id) { setDone(id, !state.completed[id]); saveState(); refreshList(); }
+
+function clearAll() {
+  if (!confirm('Uncheck everything in this cycle?')) return;
   state.completed = {}; saveState(); render();
-};
+}
 
+function nextCycle() { flash = ''; startNextCycle(); saveState(); render(); }
 
+// ── Bootstrap ──────────────────────────────────────────────────────────────
+// A session can point at exercises that have since been removed from the library
+function cleanSession() {
+  const s = state.session;
+  if (!s) return;
+  s.steps = s.steps.filter(x => (x.ids || [x.id]).every(exById));
+  s.current = Math.min(s.current, s.steps.length - 1);
+  if (!s.steps.length) state.session = null;
+}
 
-window.closeModal = () => {
-  modal = null;
-  document.getElementById('modal-container').innerHTML = '';
-};
-
-
-window.resetApp = async () => {
-  if (!confirm('Reset everything? This clears all progress and reloads defaults.')) return;
-  localStorage.removeItem(STORAGE_KEY);
+async function init() {
+  state = loadState();
+  if (state) { upgradeState(state); cleanSession(); render(); }
   try {
-    const res = await fetch('./exercises.json');
-    const data = await res.json();
-    const exercises = data.map(e => ({ ...e, id: uid() }));
-    state = createState(exercises);
-  } catch { state = createState([]); }
-  saveState(); render();
-};
+    const res = await fetch('./exercises.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const library = await res.json();
+    if (!state) { state = { exercises: [] }; upgradeState(state); }
+    syncLibrary(library);
+    cleanSession();
+    saveState();
+    // Don't redraw under someone who has already moved on
+    if (view === 'home') render();
+  } catch (err) {
+    if (!state) document.getElementById('content').innerHTML =
+      `<div class="empty">Failed to load exercises.json.<br><small>${esc(err.message)}</small></div>`;
+  }
+}
 
 init();
 </script>

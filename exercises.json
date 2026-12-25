@@ -4,286 +4,1155 @@
     "category": "foundation",
     "family": "Supine",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "prep",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ]
+  },
+  {
+    "name": "Hollow body hold",
+    "category": "foundation",
+    "family": "Supine",
+    "subcategory": "Foundation",
+    "notes": "Low back pressed down, ribs in. Bend the knees to make it easier. Short holds",
+    "phase": "push",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Dead bugs",
     "category": "movement",
     "family": "Supine",
     "subcategory": "Movement",
-    "notes": "30 reps"
+    "notes": "30 reps",
+    "phase": "practice",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine",
+      "shoulders"
+    ]
+  },
+  {
+    "name": "Lying hip rotations",
+    "category": "movement",
+    "family": "Supine",
+    "subcategory": "Movement",
+    "notes": "Ankle over opposite knee; rotate the hip in and out, then hold with a hand on the knee. 10 reps e/s",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "hips"
+    ],
+    "source": "GMB"
   },
   {
     "name": "(Asymmetrical) happy baby",
     "category": "stretch",
     "family": "Supine",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
   },
   {
     "name": "Plow",
     "category": "stretch",
     "family": "Supine",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ]
+  },
+  {
+    "name": "Piriformis stretch",
+    "category": "stretch",
+    "family": "Supine",
+    "subcategory": "Stretch",
+    "notes": "Cross one leg fully over the other, pull that knee to the opposite shoulder. 10 reps, then hold 10-30 s e/s",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Side plank on knees with hips in air",
     "category": "foundation",
     "family": "Side Lying",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "shoulders",
+      "spine"
+    ]
   },
   {
     "name": "Side plank on feet with rotations and leg lifts",
     "category": "movement",
     "family": "Side Lying",
     "subcategory": "Movement",
-    "notes": "10 reps of combo"
+    "notes": "10 reps of combo",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "shoulders",
+      "spine",
+      "hips"
+    ]
+  },
+  {
+    "name": "Shrimp (hip escape)",
+    "category": "movement",
+    "family": "Side Lying",
+    "subcategory": "Movement",
+    "notes": "From your side, push off the foot and slide your hips back and away. Alternate sides",
+    "phase": "push",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "spine"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Supine side-lying twist",
     "category": "stretch",
     "family": "Side Lying",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ]
   },
   {
     "name": "Child's pose",
     "category": "foundation",
     "family": "Prone",
     "subcategory": "Foundation",
-    "notes": "30 breaths"
+    "notes": "30 breaths",
+    "phase": "prep",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine",
+      "hips"
+    ]
   },
   {
     "name": "Seal position",
     "category": "foundation",
     "family": "Prone",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "practice",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine",
+      "wrists"
+    ]
   },
   {
     "name": "Half rolls",
     "category": "movement",
     "family": "Prone",
     "subcategory": "Movement",
-    "notes": "15 e/s"
+    "notes": "15 e/s",
+    "phase": "practice",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ]
   },
   {
     "name": "(half) Supermans",
     "category": "movement",
     "family": "Prone",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "",
+    "phase": "push",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "spine",
+      "shoulders"
+    ]
+  },
+  {
+    "name": "Prone extension",
+    "category": "movement",
+    "family": "Prone",
+    "subcategory": "Movement",
+    "notes": "On forearms, lift and lengthen the chest. Bend from the mid and upper back, not the low back. 10 slow reps",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "spine"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Kneeling push-ups",
+    "category": "movement",
+    "family": "Prone",
+    "subcategory": "Movement",
+    "notes": "Straight line from knees to head. Stop with a few good reps left",
+    "phase": "push",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Cliff hanger",
     "category": "stretch",
     "family": "Prone",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "shoulders",
+      "spine"
+    ]
   },
   {
     "name": "Sphinx",
     "category": "stretch",
     "family": "Prone",
     "subcategory": "Stretch",
-    "notes": "30 breaths; play with elbow positioning"
+    "notes": "30 breaths; play with elbow positioning",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ]
+  },
+  {
+    "name": "Bent-arm chest stretch",
+    "category": "stretch",
+    "family": "Prone",
+    "subcategory": "Stretch",
+    "notes": "Face down, one hand out to the side; rock toward that hand and let the chest drop. 5 pulses, then hold 15-20 s e/s",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "shoulders"
+    ],
+    "source": "GMB"
   },
   {
     "name": "L-sit",
     "category": "foundation",
     "family": "Sitting",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders",
+      "hips"
+    ]
   },
   {
     "name": "Spinal rocks",
     "category": "movement",
     "family": "Sitting",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "",
+    "phase": "prep",
+    "level": 2,
+    "mins": 1,
+    "joints": [
+      "spine"
+    ]
+  },
+  {
+    "name": "Seated rotation & side bend",
+    "category": "movement",
+    "family": "Sitting",
+    "subcategory": "Movement",
+    "notes": "Exhale as you rotate one way, inhale as you bend the other way. 30 s e/s",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "spine"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Traveling butterfly",
+    "category": "movement",
+    "family": "Sitting",
+    "subcategory": "Movement",
+    "notes": "From straight legs, push your hips to your heels into butterfly and back. Keep moving, no long holds",
+    "phase": "practice",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "wrists"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Three point bridge",
+    "category": "movement",
+    "family": "Sitting",
+    "subcategory": "Movement",
+    "notes": "One hand behind you, fingers away; drive the hips up and reach the free arm overhead. 5-10 s, alternate sides",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders",
+      "hips"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Ring sit butterfly stretch",
     "category": "stretch",
     "family": "Sitting",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
   },
   {
     "name": "Pancake (V-sit)",
     "category": "stretch",
     "family": "Sitting",
     "subcategory": "Stretch",
-    "notes": "using bands or table leg"
+    "notes": "using bands or table leg",
+    "phase": "stretch",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
   },
   {
     "name": "90:90",
     "category": "stretch",
     "family": "Sitting",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
+  },
+  {
+    "name": "Lounge chair stretch",
+    "category": "stretch",
+    "family": "Sitting",
+    "subcategory": "Stretch",
+    "notes": "Hands behind you, fingers back. Chest up, shoulders back; pulse 5x, then hold 10-30 s",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Half pancake",
+    "category": "stretch",
+    "family": "Sitting",
+    "subcategory": "Stretch",
+    "notes": "One leg straight, one bent. Rotate to the bent knee, reach the top arm over toward the straight leg. 30-60 s e/s",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "spine"
+    ],
+    "source": "GMB"
   },
   {
     "name": "All fours on elbows",
     "category": "foundation",
     "family": "Quadruped",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "prep",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "shoulders",
+      "spine"
+    ]
   },
   {
     "name": "Bird dogs",
     "category": "movement",
     "family": "Quadruped",
     "subcategory": "Movement",
-    "notes": "30 reps"
+    "notes": "30 reps",
+    "phase": "practice",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine",
+      "shoulders"
+    ]
   },
   {
     "name": "High Bear crawl",
     "category": "movement",
     "family": "Quadruped",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "Hips high, opposite hand and foot move together. Bend the knees as much as you need",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ],
+    "flow": true
   },
   {
     "name": "Crab",
     "category": "movement",
     "family": "Quadruped",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "Belly up, hands behind you. Push up tall, move slowly, avoid swaying side to side",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders",
+      "hips"
+    ],
+    "flow": true
+  },
+  {
+    "name": "Wrist rocks",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "On all fours, rock 5x with fingers forward, then 5x with fingers toward the knees. Hold the last rep 10 s",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "wrists"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Palm lifts & wrist side-to-sides",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "Fingers stay down: lift the palms 10x, then rock side to side 10x with fingers pointing out",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "wrists"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Plank circles for wrists",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "Hands and knees, palms flat; circle your weight around the hands. 5 each way. Knees further back is harder",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Shoulder circles on all fours",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "Straight arms, draw the widest circle you can with the shoulder blades. 5 each way",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Spinal circles on all fours",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "Slow circles with the ribcage and whole spine. Change direction halfway",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "spine"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Quadruped twist",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "One hand on the low back, lead with the elbow and look up. 30 s e/s",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "spine",
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Wag tail",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "Knees together, feet lifted; swing the feet side to side with a flat back. 10 e/s",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "spine"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Sit-through to frog",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "From all fours, thread one leg through and sit, return, open the knees into frog. 5 rounds",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "wrists",
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Bent-arm Bear",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "Bear with elbows bent and weight shifted into the hands. Small steps, short sets",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ],
+    "flow": true,
+    "source": "GMB"
+  },
+  {
+    "name": "Crab toe taps",
+    "category": "movement",
+    "family": "Quadruped",
+    "subcategory": "Movement",
+    "notes": "In Crab, hips up, reach one hand to the opposite foot. Alternate",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders",
+      "hips"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Quadruped side bend",
+    "category": "stretch",
+    "family": "Quadruped",
+    "subcategory": "Stretch",
+    "notes": "Walk the hands to one side, sit back and breathe into the long side. 10 reps, then hold 30 s e/s",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine",
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Frog stretch",
+    "category": "stretch",
+    "family": "Quadruped",
+    "subcategory": "Stretch",
+    "notes": "Knees wide, insides of the feet down. Rock back while squeezing the knees, relax forward, then hold up to 1 min",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Upper back opener on a chair",
+    "category": "stretch",
+    "family": "Quadruped",
+    "subcategory": "Stretch",
+    "notes": "Elbows on a chair, drop the hips back and let the chest sink on the exhale. 30-60 s",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "shoulders",
+      "spine"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Lunge hold",
     "category": "foundation",
     "family": "Lunge",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "ankles"
+    ]
   },
   {
     "name": "Duck walking",
     "category": "movement",
     "family": "Lunge",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "ankles"
+    ],
+    "flow": true
+  },
+  {
+    "name": "Kneeling lunge rocks",
+    "category": "movement",
+    "family": "Lunge",
+    "subcategory": "Movement",
+    "notes": "Chest tall, squeeze the rear glute, ease in and out. 10 e/s, no long hold",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "hips",
+      "ankles"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Lunge rotations",
+    "category": "movement",
+    "family": "Lunge",
+    "subcategory": "Movement",
+    "notes": "In a lunge, hand down by the front foot; rotate and reach the other arm up. 5 e/s",
+    "phase": "prep",
+    "level": 2,
+    "mins": 1,
+    "joints": [
+      "spine",
+      "hips"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Lunge to pigeon to squat",
+    "category": "movement",
+    "family": "Lunge",
+    "subcategory": "Movement",
+    "notes": "Flow through all three, pausing for a breath or two in each. Switch sides",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "ankles"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Blaster",
     "category": "stretch",
     "family": "Lunge",
     "subcategory": "Stretch",
-    "notes": "On all fours + lunge stepup + hip flexor stretch"
+    "notes": "On all fours + lunge stepup + hip flexor stretch",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
   },
   {
     "name": "Half kneel",
     "category": "stretch",
     "family": "Lunge",
     "subcategory": "Stretch",
-    "notes": "bottom of hunter's lunge + bring arms down to ground"
+    "notes": "bottom of hunter's lunge + bring arms down to ground",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
+  },
+  {
+    "name": "Pigeon stretch",
+    "category": "stretch",
+    "family": "Lunge",
+    "subcategory": "Stretch",
+    "notes": "Front knee around 90 degrees, chest tall; roll the hip toward the heel, then the back foot. 10 reps, then hold 10-30 s e/s",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Kneeling hamstring stretch",
+    "category": "stretch",
+    "family": "Lunge",
+    "subcategory": "Stretch",
+    "notes": "Front leg straight, hinge from the hips with a long back. 10 reps, then hold 10-30 s e/s",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Low bear crawl hold on 1 arm",
     "category": "foundation",
     "family": "Squat",
     "subcategory": "Foundation",
-    "notes": "accumulate 30 breaths, neck nods & rotations"
+    "notes": "accumulate 30 breaths, neck nods & rotations",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ]
   },
   {
     "name": "Squat hold on toes",
     "category": "foundation",
     "family": "Squat",
     "subcategory": "Foundation",
-    "notes": "accumulate 30 breaths, neck nods & rotations"
+    "notes": "accumulate 30 breaths, neck nods & rotations",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "ankles",
+      "hips"
+    ]
   },
   {
     "name": "Low bear crawl",
     "category": "movement",
     "family": "Squat",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "",
+    "phase": "push",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ],
+    "flow": true
+  },
+  {
+    "name": "A-frame to squat",
+    "category": "movement",
+    "family": "Squat",
+    "subcategory": "Movement",
+    "notes": "Push the floor away in the A-frame, then walk the feet in to a squat. A few breaths in each, back and forth",
+    "phase": "prep",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "shoulders",
+      "hips",
+      "ankles"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Squatting knee drops",
+    "category": "movement",
+    "family": "Squat",
+    "subcategory": "Movement",
+    "notes": "In your comfortable squat, rotate one knee in toward the floor, then the other. Keep moving",
+    "phase": "prep",
+    "level": 2,
+    "mins": 1,
+    "joints": [
+      "hips",
+      "ankles"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Monkey",
+    "category": "movement",
+    "family": "Squat",
+    "subcategory": "Movement",
+    "notes": "Squat, plant both hands to one side, shift the weight and hop or step across. Go both ways",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders",
+      "hips",
+      "ankles"
+    ],
+    "flow": true,
+    "source": "GMB"
+  },
+  {
+    "name": "Frogger",
+    "category": "movement",
+    "family": "Squat",
+    "subcategory": "Movement",
+    "notes": "From a squat, reach the hands forward, push down to lift the hips, land softly behind the hands",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders",
+      "hips",
+      "ankles"
+    ],
+    "flow": true,
+    "source": "GMB"
+  },
+  {
+    "name": "Cossack squat",
+    "category": "movement",
+    "family": "Squat",
+    "subcategory": "Movement",
+    "notes": "Wide stance, sink to one side with the other leg straight. Use a support if needed",
+    "phase": "push",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "ankles"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Squat hold on flat feet",
     "category": "stretch",
     "family": "Squat",
     "subcategory": "Stretch",
-    "notes": "accumulate 5 min"
+    "notes": "accumulate 5 min",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 5,
+    "joints": [
+      "hips",
+      "ankles"
+    ]
   },
   {
     "name": "Thread the needle",
     "category": "stretch",
     "family": "Squat",
     "subcategory": "Stretch",
-    "notes": "sit on yoga block"
+    "notes": "sit on yoga block",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
   },
   {
     "name": "Moving Squat one foot flat one foot on toes",
     "category": "stretch",
     "family": "Squat",
     "subcategory": "Stretch",
-    "notes": "stretch ankle & calf & shift weight continuously"
+    "notes": "stretch ankle & calf & shift weight continuously",
+    "phase": "stretch",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "ankles",
+      "hips"
+    ]
   },
   {
     "name": "Seiza",
     "category": "foundation",
     "family": "Standing",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "prep",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "ankles",
+      "spine"
+    ]
   },
   {
     "name": "Tall kneeling",
     "category": "foundation",
     "family": "Standing",
     "subcategory": "Foundation",
-    "notes": "30 breaths, neck nods & rotations"
+    "notes": "30 breaths, neck nods & rotations",
+    "phase": "prep",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "hips",
+      "spine"
+    ]
   },
   {
     "name": "Standing cross crawl",
     "category": "movement",
     "family": "Standing",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "hips",
+      "spine"
+    ]
   },
   {
     "name": "Hip windmills",
     "category": "movement",
     "family": "Standing",
     "subcategory": "Movement",
-    "notes": ""
+    "notes": "",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
+  },
+  {
+    "name": "Full body shake",
+    "category": "movement",
+    "family": "Standing",
+    "subcategory": "Movement",
+    "notes": "Feet shoulder-width, soft knees. Shake everything out, lift and drop the shoulders",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "shoulders"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Tall kneeling side reach",
+    "category": "movement",
+    "family": "Standing",
+    "subcategory": "Movement",
+    "notes": "One hand on the hip, other arm long overhead; exhale up and over. 30 s e/s",
+    "phase": "prep",
+    "level": 1,
+    "mins": 1,
+    "joints": [
+      "shoulders",
+      "spine"
+    ],
+    "source": "GMB"
+  },
+  {
+    "name": "Inchworm",
+    "category": "movement",
+    "family": "Standing",
+    "subcategory": "Movement",
+    "notes": "Fold, walk the hands out to a plank, walk the feet back in. Bend the knees as needed",
+    "phase": "practice",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "wrists",
+      "shoulders"
+    ],
+    "flow": true,
+    "source": "GMB"
   },
   {
     "name": "Rag doll forward fold",
     "category": "stretch",
     "family": "Standing",
     "subcategory": "Stretch",
-    "notes": "hold at least until able to touch floor with all fingers"
+    "notes": "hold at least until able to touch floor with all fingers",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "spine"
+    ]
   },
   {
     "name": "Pins & needles",
     "category": "stretch",
     "family": "Standing",
     "subcategory": "Stretch",
-    "notes": "max. attempt"
+    "notes": "max. attempt",
+    "phase": "stretch",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
   },
   {
     "name": "Horse stance",
     "category": "stretch",
     "family": "Standing",
     "subcategory": "Stretch",
-    "notes": ""
+    "notes": "",
+    "phase": "stretch",
+    "level": 3,
+    "mins": 2,
+    "joints": [
+      "hips"
+    ]
+  },
+  {
+    "name": "Clasped hands extension",
+    "category": "stretch",
+    "family": "Standing",
+    "subcategory": "Stretch",
+    "notes": "Fingers laced behind you (or hold a towel), chest tall, lift the arms. 5 pulses, then hold 10-30 s",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "shoulders"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Backward walking",
     "category": "foundation",
     "family": "Walking & Favorites",
     "subcategory": "Foundation",
-    "notes": "at least 5 min"
+    "notes": "at least 5 min",
+    "phase": "practice",
+    "level": 1,
+    "mins": 5,
+    "joints": [
+      "ankles"
+    ]
+  },
+  {
+    "name": "Passive to active hang",
+    "category": "movement",
+    "family": "Walking & Favorites",
+    "subcategory": "Movement",
+    "notes": "Needs a bar, feet can stay down. Alternate relaxed hang and straight-arm pull, 5 reps",
+    "phase": "push",
+    "level": 2,
+    "mins": 2,
+    "joints": [
+      "shoulders"
+    ],
+    "source": "GMB"
   },
   {
     "name": "Incline step ankle stretch (straight & bent knee)",
     "category": "stretch",
     "family": "Walking & Favorites",
     "subcategory": "Stretch",
-    "notes": "e.g. on rack foot"
+    "notes": "e.g. on rack foot",
+    "phase": "stretch",
+    "level": 1,
+    "mins": 2,
+    "joints": [
+      "ankles"
+    ]
   }
 ]
