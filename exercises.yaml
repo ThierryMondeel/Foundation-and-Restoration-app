@@ -2,7 +2,10 @@
 # Edit this file to update your exercise list, then run: python3 convert.py
 #
 # Fields per exercise:
-#   Name, Notes
+#   Name
+#   How      what it is and how to do it, in 1 or 2 sentences
+#   Link     optional, a page or video that shows it
+#   Notes    your own reps, time or reminders
 #   Phase    where it goes in a session: prep, practice, push or stretch
 #   Level    1 easy, 2 medium, 3 hard. Sessions always open with a level 1
 #   Minutes  time to reserve for it (both sides together)
@@ -13,6 +16,7 @@
 Supine:
   Foundation:
     - Name: "Supine with knees straightish in the air"
+      How: "Lie on your back with your legs in the air and knees almost straight. Keep your low back heavy on the floor and breathe into your belly."
       Notes: "30 breaths, neck nods & rotations"
       Phase: prep
       Level: 1
@@ -20,7 +24,9 @@ Supine:
       Joints: "spine"
 
     - Name: "Hollow body hold"
-      Notes: "Low back pressed down, ribs in. Bend the knees to make it easier. Short holds"
+      How: "On your back, press your low back into the floor, lift your shoulders slightly and extend your legs. If your back arches, bend your knees toward your chest."
+      Link: "https://gmb.io/hollow-body/"
+      Notes: "Several short holds"
       Phase: push
       Level: 2
       Minutes: 2
@@ -29,6 +35,7 @@ Supine:
 
   Movement:
     - Name: "Dead bugs"
+      How: "On your back, arms up and knees over hips. Lower the opposite arm and leg slowly without letting your low back lift, then switch."
       Notes: "30 reps"
       Phase: practice
       Level: 1
@@ -36,7 +43,9 @@ Supine:
       Joints: "spine, shoulders"
 
     - Name: "Lying hip rotations"
-      Notes: "Ankle over opposite knee; rotate the hip in and out, then hold with a hand on the knee. 10 reps e/s"
+      How: "On your back with knees bent, cross one ankle over the opposite knee. Rotate that hip in and out, then press the knee gently with your hand to hold."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "10 reps e/s, last one held 10-30 s"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -45,6 +54,7 @@ Supine:
 
   Stretch:
     - Name: "(Asymmetrical) happy baby"
+      How: "On your back, hold the outsides of your feet and draw your knees toward your armpits, tailbone heavy. For the asymmetrical version, work one leg at a time."
       Notes: ""
       Phase: stretch
       Level: 1
@@ -52,6 +62,7 @@ Supine:
       Joints: "hips"
 
     - Name: "Plow"
+      How: "From your back, roll your hips up and lower your feet toward the floor behind your head. Keep the weight on your upper shoulders, never on your neck."
       Notes: ""
       Phase: stretch
       Level: 3
@@ -59,7 +70,9 @@ Supine:
       Joints: "spine"
 
     - Name: "Piriformis stretch"
-      Notes: "Cross one leg fully over the other, pull that knee to the opposite shoulder. 10 reps, then hold 10-30 s e/s"
+      How: "On your back, cross one leg fully over the other so the knee sits on the thigh. Pull that knee toward the opposite shoulder."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "10 reps, then hold 10-30 s e/s"
       Phase: stretch
       Level: 1
       Minutes: 2
@@ -70,6 +83,7 @@ Supine:
 Side Lying:
   Foundation:
     - Name: "Side plank on knees with hips in air"
+      How: "Prop yourself on one forearm with knees bent and stacked, then lift your hips so shoulders, hips and knees form a line. Push the floor away."
       Notes: "30 breaths, neck nods & rotations"
       Phase: practice
       Level: 2
@@ -78,6 +92,7 @@ Side Lying:
 
   Movement:
     - Name: "Side plank on feet with rotations and leg lifts"
+      How: "In a side plank on your feet, rotate your top arm under your body and back up, then lift the top leg. Keep your hips high throughout."
       Notes: "10 reps of combo"
       Phase: push
       Level: 3
@@ -85,7 +100,9 @@ Side Lying:
       Joints: "shoulders, spine, hips"
 
     - Name: "Shrimp (hip escape)"
-      Notes: "From your side, push off the foot and slide your hips back and away. Alternate sides"
+      How: "From your back, plant one foot, turn onto your side and push off to slide your hips back and away. Get your hips off the floor, straighten out and switch sides."
+      Link: "https://www.grapplearts.com/ultimate-guide-developing-bjj-hip-movement-shrimping/"
+      Notes: "Alternate sides"
       Phase: push
       Level: 2
       Minutes: 2
@@ -94,6 +111,7 @@ Side Lying:
 
   Stretch:
     - Name: "Supine side-lying twist"
+      How: "Lie on your side with knees bent and stacked, then open your top arm and chest toward the floor behind you. Let your knees stay heavy."
       Notes: ""
       Phase: stretch
       Level: 1
@@ -104,6 +122,7 @@ Side Lying:
 Prone:
   Foundation:
     - Name: "Child's pose"
+      How: "Kneel, sit your hips back to your heels and fold forward with your arms long or by your sides. Breathe into your back and sides."
       Notes: "30 breaths"
       Phase: prep
       Level: 1
@@ -111,6 +130,7 @@ Prone:
       Joints: "spine, hips"
 
     - Name: "Seal position"
+      How: "From your belly, press up on straight arms with your legs relaxed on the floor. Chest tall, shoulders away from your ears."
       Notes: "30 breaths, neck nods & rotations"
       Phase: practice
       Level: 1
@@ -119,6 +139,7 @@ Prone:
 
   Movement:
     - Name: "Half rolls"
+      How: "Lie on your belly and roll toward your back and return, led by your head and one arm or leg. Keep the rest of the body relaxed."
       Notes: "15 e/s"
       Phase: practice
       Level: 1
@@ -126,6 +147,7 @@ Prone:
       Joints: "spine"
 
     - Name: "(half) Supermans"
+      How: "Face down, arms overhead. Lift the opposite arm and leg for the half version, or everything for the full one, reaching long instead of high."
       Notes: ""
       Phase: push
       Level: 2
@@ -133,7 +155,9 @@ Prone:
       Joints: "spine, shoulders"
 
     - Name: "Prone extension"
-      Notes: "On forearms, lift and lengthen the chest. Bend from the mid and upper back, not the low back. 10 slow reps"
+      How: "Face down on your forearms, lengthen and lift your chest, then lower. Bend from your mid and upper back, not your low back."
+      Link: "https://gmb.io/back-stretches/"
+      Notes: "10 slow reps"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -141,7 +165,9 @@ Prone:
       Source: GMB
 
     - Name: "Kneeling push-ups"
-      Notes: "Straight line from knees to head. Stop with a few good reps left"
+      How: "From hands and knees, lower your torso with your forearms vertical and shoulders over your wrists, then press up. Turn your elbow pits forward."
+      Link: "https://gmb.io/push-up/"
+      Notes: "Stop with a few good reps left"
       Phase: push
       Level: 2
       Minutes: 2
@@ -157,6 +183,7 @@ Prone:
       Joints: "shoulders, spine"
 
     - Name: "Sphinx"
+      How: "Lie on your belly propped on your forearms, elbows around shoulder level. Draw your chest forward and up while your hips stay down."
       Notes: "30 breaths; play with elbow positioning"
       Phase: stretch
       Level: 1
@@ -164,7 +191,9 @@ Prone:
       Joints: "spine"
 
     - Name: "Bent-arm chest stretch"
-      Notes: "Face down, one hand out to the side; rock toward that hand and let the chest drop. 5 pulses, then hold 15-20 s e/s"
+      How: "Lie face down with one hand out to the side, fingers pointing away and elbow up. Rock toward that hand and let your chest drop."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "5 pulses, then hold 15-20 s e/s"
       Phase: stretch
       Level: 2
       Minutes: 2
@@ -175,6 +204,7 @@ Prone:
 Sitting:
   Foundation:
     - Name: "L-sit"
+      How: "Sit with legs straight, hands beside your hips, and press down to lift your hips and, if you can, your legs. Lock your elbows and push your shoulders down."
       Notes: "30 breaths, neck nods & rotations"
       Phase: push
       Level: 3
@@ -183,6 +213,7 @@ Sitting:
 
   Movement:
     - Name: "Spinal rocks"
+      How: "Sit, hug your knees and round your back, then rock back to your shoulder blades and up again. Stay round and don't roll onto your neck."
       Notes: ""
       Phase: prep
       Level: 2
@@ -190,7 +221,9 @@ Sitting:
       Joints: "spine"
 
     - Name: "Seated rotation & side bend"
-      Notes: "Exhale as you rotate one way, inhale as you bend the other way. 30 s e/s"
+      How: "Sit on a chair or stool. Rotate one way as you exhale, then bend to the other side as you inhale."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "30 s e/s"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -198,7 +231,9 @@ Sitting:
       Source: GMB
 
     - Name: "Traveling butterfly"
-      Notes: "From straight legs, push your hips to your heels into butterfly and back. Keep moving, no long holds"
+      How: "Sit with your legs straight, then push your hips toward your heels until you are in a butterfly. Push back out and keep moving."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "10 reps, no long holds"
       Phase: practice
       Level: 1
       Minutes: 2
@@ -206,7 +241,9 @@ Sitting:
       Source: GMB
 
     - Name: "Three point bridge"
-      Notes: "One hand behind you, fingers away; drive the hips up and reach the free arm overhead. 5-10 s, alternate sides"
+      How: "Squat with one hand on the floor behind you, fingers pointing away, and drive your hips up. Reach the free arm up and back and turn toward the supporting hand."
+      Link: "https://gmb.io/three-point-bridge/"
+      Notes: "5-10 s, alternate sides"
       Phase: practice
       Level: 2
       Minutes: 2
@@ -215,6 +252,7 @@ Sitting:
 
   Stretch:
     - Name: "Ring sit butterfly stretch"
+      How: "Sit tall with the soles of your feet together and knees out to the sides. Hinge forward with a long back and let your knees sink."
       Notes: ""
       Phase: stretch
       Level: 1
@@ -222,6 +260,7 @@ Sitting:
       Joints: "hips"
 
     - Name: "Pancake (V-sit)"
+      How: "Sit with straight legs spread wide and tip your pelvis forward, bringing your belly toward the floor. Keep kneecaps pointing up and back long."
       Notes: "using bands or table leg"
       Phase: stretch
       Level: 3
@@ -229,6 +268,7 @@ Sitting:
       Joints: "hips"
 
     - Name: "90:90"
+      How: "Sit with one leg bent 90 degrees in front and the other 90 degrees to the side. Sit tall and lean over the front shin with a long back."
       Notes: ""
       Phase: stretch
       Level: 2
@@ -236,7 +276,9 @@ Sitting:
       Joints: "hips"
 
     - Name: "Lounge chair stretch"
-      Notes: "Hands behind you, fingers back. Chest up, shoulders back; pulse 5x, then hold 10-30 s"
+      How: "Sit with your hands behind you, fingers pointing back. Lift your chest and pull your shoulder blades down and back; scoot your hips forward to go deeper."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "5 pulses, then hold 10-30 s"
       Phase: stretch
       Level: 2
       Minutes: 2
@@ -244,7 +286,9 @@ Sitting:
       Source: GMB
 
     - Name: "Half pancake"
-      Notes: "One leg straight, one bent. Rotate to the bent knee, reach the top arm over toward the straight leg. 30-60 s e/s"
+      How: "Sit with one leg straight and one bent. Turn your chest toward the bent knee, then reach the top arm overhead toward the straight leg."
+      Link: "https://gmb.io/back-stretches/"
+      Notes: "30-60 s e/s"
       Phase: stretch
       Level: 2
       Minutes: 2
@@ -255,6 +299,7 @@ Sitting:
 Quadruped:
   Foundation:
     - Name: "All fours on elbows"
+      How: "On hands and knees, but supported on your forearms, with elbows under shoulders and knees under hips. Keep a long spine and breathe into your belly."
       Notes: "30 breaths, neck nods & rotations"
       Phase: prep
       Level: 1
@@ -263,6 +308,7 @@ Quadruped:
 
   Movement:
     - Name: "Bird dogs"
+      How: "On hands and knees, reach the opposite arm and leg long, pause, and return. Keep your hips level and your back still."
       Notes: "30 reps"
       Phase: practice
       Level: 1
@@ -270,7 +316,9 @@ Quadruped:
       Joints: "spine, shoulders"
 
     - Name: "High Bear crawl"
-      Notes: "Hips high, opposite hand and foot move together. Bend the knees as much as you need"
+      How: "Walk on hands and feet with your hips high, moving opposite hand and foot together. Bend your knees as much as you need."
+      Link: "https://gmb.io/bear/"
+      Notes: ""
       Phase: practice
       Level: 2
       Minutes: 2
@@ -278,7 +326,9 @@ Quadruped:
       Flow: yes
 
     - Name: "Crab"
-      Notes: "Belly up, hands behind you. Push up tall, move slowly, avoid swaying side to side"
+      How: "Belly up on hands and feet with your hips lifted, walk with small steps. Keep your hands and feet close to your body and your shoulders away from your ears."
+      Link: "https://gmb.io/crab/"
+      Notes: ""
       Phase: practice
       Level: 2
       Minutes: 2
@@ -286,7 +336,9 @@ Quadruped:
       Flow: yes
 
     - Name: "Wrist rocks"
-      Notes: "On all fours, rock 5x with fingers forward, then 5x with fingers toward the knees. Hold the last rep 10 s"
+      How: "On all fours with palms flat, rock forward and back over your hands, first with fingers forward, then with fingers toward your knees. Keep your elbow pits facing forward."
+      Link: "https://gmb.io/wrists/"
+      Notes: "5 pulses each way, hold the last 10 s"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -294,7 +346,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Palm lifts & wrist side-to-sides"
-      Notes: "Fingers stay down: lift the palms 10x, then rock side to side 10x with fingers pointing out"
+      How: "On all fours, lift your palms while your fingers stay down. Then turn your fingers outward and rock side to side with flat palms."
+      Link: "https://gmb.io/wrists/"
+      Notes: "10 reps of each"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -302,7 +356,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Plank circles for wrists"
-      Notes: "Hands and knees, palms flat; circle your weight around the hands. 5 each way. Knees further back is harder"
+      How: "On hands and knees with palms flat, shift your weight in circles around your hands. Move your knees further back to make it harder."
+      Link: "https://gmb.io/wrists/"
+      Notes: "5 each way"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -310,7 +366,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Shoulder circles on all fours"
-      Notes: "Straight arms, draw the widest circle you can with the shoulder blades. 5 each way"
+      How: "On all fours with straight arms, draw the widest circles you can with your shoulder blades: push down, pull up, push forward, pull back."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "5 each way"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -318,7 +376,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Spinal circles on all fours"
-      Notes: "Slow circles with the ribcage and whole spine. Change direction halfway"
+      How: "On all fours, move your ribcage and whole spine in slow, wide circles. Keep your hands and knees planted."
+      Link: "https://www.youtube.com/watch?v=4kXCxpomK5c&t=482s"
+      Notes: "Change direction halfway"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -326,7 +386,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Quadruped twist"
-      Notes: "One hand on the low back, lead with the elbow and look up. 30 s e/s"
+      How: "On all fours, put one hand on your hip or low back. Lead with that elbow, rotate your chest open and look up."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "30 s e/s"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -334,7 +396,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Wag tail"
-      Notes: "Knees together, feet lifted; swing the feet side to side with a flat back. 10 e/s"
+      How: "On all fours with your knees together, lift your feet and swing them side to side. Keep your back flat so your spine bends sideways."
+      Link: "https://gmb.io/back-stretches/"
+      Notes: "10 e/s"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -342,7 +406,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Sit-through to frog"
-      Notes: "From all fours, thread one leg through and sit, return, open the knees into frog. 5 rounds"
+      How: "From all fours, plant one foot and bring the other leg through to sit on that hip. Rotate on into a wide-kneed frog, then return and switch."
+      Link: "https://gmb.io/bjj-mobility/"
+      Notes: "5 rounds"
       Phase: practice
       Level: 2
       Minutes: 2
@@ -350,7 +416,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Bent-arm Bear"
-      Notes: "Bear with elbows bent and weight shifted into the hands. Small steps, short sets"
+      How: "Walk like a Bear with your elbows bent, so your shoulders and arms carry more weight. Take small steps and keep your hips high."
+      Link: "https://gmb.io/bear/"
+      Notes: "Short sets"
       Phase: push
       Level: 3
       Minutes: 2
@@ -359,7 +427,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Crab toe taps"
-      Notes: "In Crab, hips up, reach one hand to the opposite foot. Alternate"
+      How: "In Crab with your hips up, kick one leg up and touch that foot with the opposite hand. Don't let your hips drop, then switch."
+      Link: "https://workoutlabs.com/exercise-guide/crab-toe-touches/"
+      Notes: "Alternate sides"
       Phase: push
       Level: 3
       Minutes: 2
@@ -368,7 +438,9 @@ Quadruped:
 
   Stretch:
     - Name: "Quadruped side bend"
-      Notes: "Walk the hands to one side, sit back and breathe into the long side. 10 reps, then hold 30 s e/s"
+      How: "Kneel and walk both hands out to one side, about 45 degrees. Sit your hips back until you feel your long side stretch."
+      Link: "https://gmb.io/back-stretches/"
+      Notes: "10 reps, then hold 30 s e/s"
       Phase: stretch
       Level: 1
       Minutes: 2
@@ -376,7 +448,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Frog stretch"
-      Notes: "Knees wide, insides of the feet down. Rock back while squeezing the knees, relax forward, then hold up to 1 min"
+      How: "On hands and knees, open your knees wide with the insides of your feet on the floor. Rock back while squeezing your knees together, then relax forward."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "Several reps, then hold up to 1 min"
       Phase: stretch
       Level: 2
       Minutes: 2
@@ -384,7 +458,9 @@ Quadruped:
       Source: GMB
 
     - Name: "Upper back opener on a chair"
-      Notes: "Elbows on a chair, drop the hips back and let the chest sink on the exhale. 30-60 s"
+      How: "Kneel in front of a chair with the backs of your elbows on the seat. Drop your hips back and let your chest sink as you breathe out."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "30-60 s"
       Phase: stretch
       Level: 1
       Minutes: 2
@@ -395,6 +471,7 @@ Quadruped:
 Lunge:
   Foundation:
     - Name: "Lunge hold"
+      How: "Hold a split stance with both knees bent and the back knee just off the floor. Keep your torso tall and front foot flat."
       Notes: "30 breaths, neck nods & rotations"
       Phase: practice
       Level: 2
@@ -403,6 +480,7 @@ Lunge:
 
   Movement:
     - Name: "Duck walking"
+      How: "Walk forward while staying low in a squat. Keep your chest up and take small steps; stop if your knees complain."
       Notes: ""
       Phase: push
       Level: 3
@@ -411,7 +489,9 @@ Lunge:
       Flow: yes
 
     - Name: "Kneeling lunge rocks"
-      Notes: "Chest tall, squeeze the rear glute, ease in and out. 10 e/s, no long hold"
+      How: "Kneel in a lunge with your chest tall and front shin upright. Squeeze the rear glute and ease your hips forward and back."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "10 e/s, no long hold"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -419,7 +499,9 @@ Lunge:
       Source: GMB
 
     - Name: "Lunge rotations"
-      Notes: "In a lunge, hand down by the front foot; rotate and reach the other arm up. 5 e/s"
+      How: "In a lunge, put one hand on the floor beside your front foot. Rotate your chest and reach the other arm to the ceiling."
+      Link: "https://www.youtube.com/watch?v=4kXCxpomK5c&t=938s"
+      Notes: "5 e/s"
       Phase: prep
       Level: 2
       Minutes: 1
@@ -427,7 +509,9 @@ Lunge:
       Source: GMB
 
     - Name: "Lunge to pigeon to squat"
-      Notes: "Flow through all three, pausing for a breath or two in each. Switch sides"
+      How: "From a kneeling lunge, lower the front leg into a bent-knee pigeon, then come up into a comfortable squat. Pause a breath or two in each."
+      Link: "https://gmb.io/bjj-mobility/"
+      Notes: "Switch sides each round"
       Phase: practice
       Level: 2
       Minutes: 2
@@ -436,6 +520,7 @@ Lunge:
 
   Stretch:
     - Name: "Blaster"
+      How: "From all fours, step one foot up into a lunge, then sink your hips forward to stretch the front of the back hip."
       Notes: "On all fours + lunge stepup + hip flexor stretch"
       Phase: stretch
       Level: 2
@@ -443,6 +528,7 @@ Lunge:
       Joints: "hips"
 
     - Name: "Half kneel"
+      How: "Kneel on one knee in the bottom of a hunter's lunge and bring your arms down toward the ground. Keep the front foot flat."
       Notes: "bottom of hunter's lunge + bring arms down to ground"
       Phase: stretch
       Level: 2
@@ -450,7 +536,9 @@ Lunge:
       Joints: "hips"
 
     - Name: "Pigeon stretch"
-      Notes: "Front knee around 90 degrees, chest tall; roll the hip toward the heel, then the back foot. 10 reps, then hold 10-30 s e/s"
+      How: "Sit with your front knee bent about 90 degrees and your back leg behind you, chest tall. Roll the back hip toward the front heel, then toward the back foot."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "10 reps, then hold 10-30 s e/s"
       Phase: stretch
       Level: 2
       Minutes: 2
@@ -458,7 +546,9 @@ Lunge:
       Source: GMB
 
     - Name: "Kneeling hamstring stretch"
-      Notes: "Front leg straight, hinge from the hips with a long back. 10 reps, then hold 10-30 s e/s"
+      How: "From half kneeling, straighten your front leg and hinge forward from your hips. Keep your back long; a slight knee bend is fine."
+      Link: "https://www.youtube.com/watch?v=4kXCxpomK5c&t=938s"
+      Notes: "10 reps, then hold 10-30 s e/s"
       Phase: stretch
       Level: 1
       Minutes: 2
@@ -469,6 +559,7 @@ Lunge:
 Squat:
   Foundation:
     - Name: "Low bear crawl hold on 1 arm"
+      How: "On hands and toes with knees just above the floor, lift one hand and hold still. Keep your hips level, then switch hands."
       Notes: "accumulate 30 breaths, neck nods & rotations"
       Phase: push
       Level: 3
@@ -476,6 +567,7 @@ Squat:
       Joints: "wrists, shoulders"
 
     - Name: "Squat hold on toes"
+      How: "Sit in a deep squat on the balls of your feet with your heels up. Stay tall and balance, using a light hand support if needed."
       Notes: "accumulate 30 breaths, neck nods & rotations"
       Phase: practice
       Level: 2
@@ -484,6 +576,7 @@ Squat:
 
   Movement:
     - Name: "Low bear crawl"
+      How: "Crawl with your knees just above the floor, moving opposite hand and foot together. Small steps, back flat and hips quiet."
       Notes: ""
       Phase: push
       Level: 2
@@ -492,7 +585,9 @@ Squat:
       Flow: yes
 
     - Name: "A-frame to squat"
-      Notes: "Push the floor away in the A-frame, then walk the feet in to a squat. A few breaths in each, back and forth"
+      How: "With hands and feet on the floor and hips high, push through your hands to flatten your back. Walk your feet in to a squat, then walk back out."
+      Link: "https://gmb.io/back-stretches/"
+      Notes: "Hold each about 10 s, back and forth"
       Phase: prep
       Level: 2
       Minutes: 2
@@ -500,7 +595,9 @@ Squat:
       Source: GMB
 
     - Name: "Squatting knee drops"
-      Notes: "In your comfortable squat, rotate one knee in toward the floor, then the other. Keep moving"
+      How: "In a comfortable deep squat, rotate one knee inward toward the floor, then the other. Sit on a low stool if a full squat is too much."
+      Link: "https://gmb.io/hip-mobility/"
+      Notes: "Keep moving"
       Phase: prep
       Level: 2
       Minutes: 1
@@ -508,7 +605,9 @@ Squat:
       Source: GMB
 
     - Name: "Monkey"
-      Notes: "Squat, plant both hands to one side, shift the weight and hop or step across. Go both ways"
+      How: "From a squat, reach both hands to one side and shift your weight onto them. Hop your feet over to follow, landing close to your hands."
+      Link: "https://gmb.io/monkey/"
+      Notes: "Go both ways"
       Phase: practice
       Level: 2
       Minutes: 2
@@ -517,7 +616,9 @@ Squat:
       Source: GMB
 
     - Name: "Frogger"
-      Notes: "From a squat, reach the hands forward, push down to lift the hips, land softly behind the hands"
+      How: "From a squat, put your palms flat in front of you and shift your weight onto them. Pull yourself forward and hop your feet softly up to your hands."
+      Link: "https://gmb.io/frogger/"
+      Notes: ""
       Phase: practice
       Level: 2
       Minutes: 2
@@ -526,7 +627,9 @@ Squat:
       Source: GMB
 
     - Name: "Cossack squat"
-      Notes: "Wide stance, sink to one side with the other leg straight. Use a support if needed"
+      How: "Stand wide and sit down to one side, that heel flat and the other leg straight with toes up. Press back up and switch; hold a support if needed."
+      Link: "https://barbend.com/cossack-squat/"
+      Notes: "Alternate sides"
       Phase: push
       Level: 3
       Minutes: 2
@@ -535,6 +638,7 @@ Squat:
 
   Stretch:
     - Name: "Squat hold on flat feet"
+      How: "Rest in your deepest squat with your heels down and chest up. Hold on to something or raise your heels a little if you need to."
       Notes: "accumulate 5 min"
       Phase: stretch
       Level: 2
@@ -549,6 +653,7 @@ Squat:
       Joints: "hips"
 
     - Name: "Moving Squat one foot flat one foot on toes"
+      How: "In a deep squat, keep one foot flat and the other on its toes, then shift your weight between them. Push the knee over the toes to stretch the ankle and calf."
       Notes: "stretch ankle & calf & shift weight continuously"
       Phase: stretch
       Level: 2
@@ -559,6 +664,7 @@ Squat:
 Standing:
   Foundation:
     - Name: "Seiza"
+      How: "Kneel and sit on your heels with the tops of your feet on the floor. Sit tall; put a cushion between hips and heels if your knees or ankles need it."
       Notes: "30 breaths, neck nods & rotations"
       Phase: prep
       Level: 1
@@ -566,6 +672,7 @@ Standing:
       Joints: "ankles, spine"
 
     - Name: "Tall kneeling"
+      How: "Kneel upright with shoulders, hips and knees in one line. Squeeze your glutes lightly and keep your ribs down."
       Notes: "30 breaths, neck nods & rotations"
       Phase: prep
       Level: 1
@@ -574,6 +681,7 @@ Standing:
 
   Movement:
     - Name: "Standing cross crawl"
+      How: "Stand and bring one knee up to touch the opposite hand or elbow, then switch. Move slowly and stay tall."
       Notes: ""
       Phase: prep
       Level: 1
@@ -588,7 +696,9 @@ Standing:
       Joints: "hips"
 
     - Name: "Full body shake"
-      Notes: "Feet shoulder-width, soft knees. Shake everything out, lift and drop the shoulders"
+      How: "Stand with soft knees and shake your whole body loose. Lift your shoulders and let them drop."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "30 s, rest, repeat"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -596,7 +706,9 @@ Standing:
       Source: GMB
 
     - Name: "Tall kneeling side reach"
-      Notes: "One hand on the hip, other arm long overhead; exhale up and over. 30 s e/s"
+      How: "Kneel tall with one hand on your hip and the other arm long overhead. Exhale and reach up and over to the side without moving your hips."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "30 s e/s"
       Phase: prep
       Level: 1
       Minutes: 1
@@ -604,7 +716,9 @@ Standing:
       Source: GMB
 
     - Name: "Inchworm"
-      Notes: "Fold, walk the hands out to a plank, walk the feet back in. Bend the knees as needed"
+      How: "Stand, fold forward and walk your hands out to a plank, then walk your feet up to your hands. Bend your knees as needed and keep your hips from sagging."
+      Link: "https://www.coachweb.com/bodyweight-exercises/9070/inchworm"
+      Notes: ""
       Phase: practice
       Level: 2
       Minutes: 2
@@ -614,6 +728,7 @@ Standing:
 
   Stretch:
     - Name: "Rag doll forward fold"
+      How: "Stand, fold from your hips and let your head and arms hang. Bend your knees as needed and relax a little more with each breath out."
       Notes: "hold at least until able to touch floor with all fingers"
       Phase: stretch
       Level: 1
@@ -628,6 +743,7 @@ Standing:
       Joints: "hips"
 
     - Name: "Horse stance"
+      How: "Stand very wide, sit down between your legs and keep your knees pushed out over your toes. Torso upright, breathe and hold."
       Notes: ""
       Phase: stretch
       Level: 3
@@ -635,7 +751,9 @@ Standing:
       Joints: "hips"
 
     - Name: "Clasped hands extension"
-      Notes: "Fingers laced behind you (or hold a towel), chest tall, lift the arms. 5 pulses, then hold 10-30 s"
+      How: "Stand and lace your fingers behind your back, or hold a towel. Roll your shoulders back and lift your arms without leaning forward."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "5 pulses, then hold 10-30 s"
       Phase: stretch
       Level: 1
       Minutes: 2
@@ -646,6 +764,7 @@ Standing:
 Walking & Favorites:
   Foundation:
     - Name: "Backward walking"
+      How: "Walk backward, landing on the ball of the foot and rolling to the heel. Check that the path behind you is clear."
       Notes: "at least 5 min"
       Phase: practice
       Level: 1
@@ -654,7 +773,9 @@ Walking & Favorites:
 
   Movement:
     - Name: "Passive to active hang"
-      Notes: "Needs a bar, feet can stay down. Alternate relaxed hang and straight-arm pull, 5 reps"
+      How: "Hang from a bar and relax, then pull your shoulders down with straight arms and hold. Your feet can stay on the ground."
+      Link: "https://gmb.io/shoulder-mobility/"
+      Notes: "Needs a bar. 5 reps, up to 10 s each position"
       Phase: push
       Level: 2
       Minutes: 2
@@ -663,6 +784,7 @@ Walking & Favorites:
 
   Stretch:
     - Name: "Incline step ankle stretch (straight & bent knee)"
+      How: "Put the ball of your foot on a raised edge with the heel down and lean forward. Do it once with a straight knee and once with a bent knee."
       Notes: "e.g. on rack foot"
       Phase: stretch
       Level: 1

@@ -276,6 +276,15 @@ body {
 .icon-btn.star { width: 40px; height: 40px; margin: -6px -6px 0 0; font-size: 21px; flex-shrink: 0; }
 .star.on, .focus-mark { color: var(--amber); }
 
+/* Descriptions */
+.how-btn {
+  border: none; background: none; padding: 6px 12px 6px 0; cursor: pointer;
+  font-family: var(--sans); font-size: 13px; color: var(--blue);
+}
+.how { font-size: 14px; line-height: 1.5; margin-bottom: 6px; }
+.how-link { color: var(--blue); white-space: nowrap; }
+.play-part { font-size: 14px; color: var(--text2); }
+
 /* Session plan and player */
 .step-icon { width: 38px; height: 38px; flex-shrink: 0; overflow: hidden; }
 .sticky-actions {
@@ -293,7 +302,8 @@ body {
 .player-hint { font-size: 14px; color: var(--text2); margin-top: 2px; }
 .player-icon { width: 110px; height: 110px; margin: 14px auto 8px; overflow: hidden; }
 .player-name { font-size: 25px; font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; }
-.player-notes { font-size: 16px; color: var(--text2); margin: 8px auto 0; max-width: 440px; min-height: 48px; }
+.player-notes { font-size: 16px; color: var(--text2); margin: 8px auto 0; max-width: 440px; }
+.player-dose { font-size: 15px; font-weight: 500; margin-top: 8px; }
 .play-cues { font-size: 14px; color: var(--text2); text-align: left; background: var(--surface2); border-radius: var(--radius); padding: 10px 13px; margin-top: 8px; }
 .play-cues div + div { margin-top: 6px; }
 .play-cues strong { font-weight: 500; color: var(--text); }
@@ -443,7 +453,7 @@ function syncLibrary(library) {
     }
     const edited = ex.notes && ex.notes !== (ex.libNotes === undefined ? item.notes : ex.libNotes);
     const notes = edited ? ex.notes : item.notes;
-    delete ex.flow; delete ex.source;
+    delete ex.flow; delete ex.source; delete ex.how; delete ex.link;
     Object.assign(ex, item, { notes, lib: true, libNotes: item.notes });
   });
   const names = new Set(library.map(i => i.name));
@@ -643,6 +653,29 @@ function starButton(e) {
     aria-label="Focus on ${esc(e.name)}" title="${on ? 'Focus: comes up more often' : 'Focus on this'}">${on ? '★' : '☆'}</button>`;
 }
 
+// What the exercise is, plus the page or video it comes from
+function howHtml(e) {
+  let link = '';
+  if (e.link) {
+    const host = new URL(e.link).hostname.replace('www.', '');
+    const label = host === 'youtube.com' ? 'Watch on YouTube' : `See it on ${host}`;
+    link = ` <a class="how-link" href="${esc(e.link)}" target="_blank" rel="noopener" onclick="pauseTimer()">${esc(label)} ↗</a>`;
+  }
+  return `${e.how ? esc(e.how) : 'No description yet.'}${link}`;
+}
+
+const openHow = new Set();   // exercises whose description is unfolded
+function howToggle(e) {
+  const open = openHow.has(e.id);
+  return `<button class="how-btn" onclick="toggleHow('${e.id}')" aria-expanded="${open}" aria-label="How to do ${esc(e.name)}">How to ${open ? '▴' : '▾'}</button>
+    ${open ? `<div class="how">${howHtml(e)}</div>` : ''}`;
+}
+
+function toggleHow(id) {
+  if (!openHow.delete(id)) openHow.add(id);
+  if (view === 'plan') render(); else refreshList();
+}
+
 function renderHome() {
   const act = active(), all = progress(act);
   const s = state.session, focus = act.filter(e => e.mode === 'focus').length;
@@ -722,6 +755,7 @@ function renderPlan() {
           <div class="ex-body">
             <div class="ex-name">${esc(e.name)}</div>
             <div class="ex-notes">${x.id ? `${esc(familyLabel(e.family))}, ` : ''}${x.mins} min${e.mode === 'focus' ? ' <span class="focus-mark">★ focus</span>' : ''}</div>
+            ${x.id ? howToggle(e) : x.ids.map(exById).map(m => `<div class="play-part">${esc(m.name)} ${howToggle(m)}</div>`).join('')}
           </div>
           <button class="btn small" onclick="swap(${i})" aria-label="Swap ${esc(e.name)}">Swap</button>
         </div>`;
@@ -746,8 +780,9 @@ function renderPlayer() {
     <div class="player-hint">${PHASES[step.phase].hint}</div>
     <div class="player-icon">${familyIcon(e.family)}</div>
     <h1 class="player-name">${esc(e.name)}</h1>
-    <div class="player-notes">${esc(e.notes)}</div>
-    ${step.ids ? `<div class="play-cues">${step.ids.map(exById).map(m => `<div><strong>${esc(m.name)}</strong> ${esc(m.notes)}</div>`).join('')}</div>` : ''}
+    ${step.id ? `<div class="player-notes">${howHtml(e)}</div>` : ''}
+    ${e.notes ? `<div class="player-dose">${esc(e.notes)}</div>` : ''}
+    ${step.ids ? `<div class="play-cues">${step.ids.map(exById).map(m => `<div><strong>${esc(m.name)}</strong> ${howHtml(m)}</div>`).join('')}</div>` : ''}
     <button class="timer" id="timer" onclick="toggleTimer()"></button>
     <div class="player-row">
       ${s.current ? `<button class="btn" onclick="stepTo(${s.current - 1})">Back</button>` : ''}
@@ -815,7 +850,7 @@ function renderList() {
   } else {
     const q = searchQ.trim().toLowerCase();
     list = state.exercises.filter(FILTERS[filter][1])
-      .filter(e => !q || `${e.name} ${e.notes} ${familyLabel(e.family)}`.toLowerCase().includes(q));
+      .filter(e => !q || `${e.name} ${e.notes} ${e.how || ''} ${familyLabel(e.family)}`.toLowerCase().includes(q));
     list.sort((a, b) => FAMILY_NAMES.indexOf(a.family) - FAMILY_NAMES.indexOf(b.family));
   }
   if (!list.length) return `<div class="empty">No exercises match.</div>`;
@@ -826,6 +861,7 @@ function renderList() {
       <div class="ex-body">
         <div class="ex-name ${done ? 'done' : ''}">${esc(e.name)}</div>
         ${e.notes ? `<div class="ex-notes">${esc(e.notes)}</div>` : ''}
+        ${howToggle(e)}
         <div class="ex-tags">
           <span class="tag ${e.category}">${cap(e.category)}</span>
           ${view === 'library' ? `<span class="tag plain">${esc(familyLabel(e.family))}</span>` : ''}
@@ -937,6 +973,8 @@ function stepTo(i) {
   saveState(); go('player');
   runTimer(state.session.steps[i].mins * 60000);
 }
+
+function pauseTimer() { if (timer.endsAt) { stopTimer(); drawTimer(); } }
 
 function toggleTimer() {
   unlockAudio();

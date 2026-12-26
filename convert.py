@@ -113,6 +113,12 @@ for movement, subcategories in data.items():
                 raise SystemExit(f"{entry['name']}: Phase must be one of {', '.join(PHASES)}")
             if exercise.get('flow', '').lower() in ('yes', 'true'):
                 entry['flow'] = True
+            if exercise.get('how'):
+                entry['how'] = exercise['how']
+            if exercise.get('link'):
+                if not exercise['link'].startswith('https://'):
+                    raise SystemExit(f"{entry['name']}: Link must start with https://")
+                entry['link'] = exercise['link']
             if exercise.get('source'):
                 entry['source'] = exercise['source']
             exercises.append(entry)
